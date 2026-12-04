@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "shifts": {
+    "1": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 22,
+        "pahaBawah": 10,
+        "sayap": 20
+      },
+      "updatedAt": "2026-12-02T01:19:20.957Z"
+    },
+    "3": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 23,
+        "pahaBawah": 17,
+        "sayap": 34
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 14,
+        "pahaBawah": 8,
+        "sayap": 12
+      },
+      "updatedAt": "2026-12-02T16:51:55.369Z"
+    },
+    "ALL": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 13,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 8,
+        "sayap": 12
+      },
+      "updatedAt": "2026-12-02T17:36:31.997Z"
+    }
+  }
+}

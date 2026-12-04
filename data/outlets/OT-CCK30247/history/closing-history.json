@@ -1,0 +1,2775 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "2026-12-01-S3-1796154599043-61ee77",
+      "date": "2026-12-01",
+      "shift": "3",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-01T19:48:14.776Z",
+      "inputSource": "WEB",
+      "friedPacks": 9,
+      "production": {
+        "wholeBags": 9,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 3
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "fried": {
+          "dadaPahaAtas": 45,
+          "pahaBawah": 18,
+          "sayap": 12
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 20,
+        "pahaBawah": 12,
+        "sayap": 37
+      },
+      "fried": {
+        "dadaPahaAtas": 45,
+        "pahaBawah": 18,
+        "sayap": 12
+      },
+      "final": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "pos": {
+        "dadaPahaAtas": 52,
+        "pahaBawah": 24,
+        "sayap": 39
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 7,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 7,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 16,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 16,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 12,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 12,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 27,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 27
+          }
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 17,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 17,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01704",
+          "menuName": "Combo Nasi Dada",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 2,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 10,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 10,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01868",
+          "menuName": "Promo Cuti",
+          "qty": 3,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 21,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 12,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 12
+          }
+        },
+        {
+          "menuCode": "MN-BKS01401",
+          "menuName": "Sambal Geprek",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 12,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01869",
+          "menuName": "Promo Paket Cuti",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 8,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 8,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01707",
+          "menuName": "Combo Mie Paha Atas",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 1,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01203",
+          "menuName": "Burger Cheese",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01304",
+          "menuName": "Hotsis",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01501",
+          "menuName": "Choco Malt",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01708",
+          "menuName": "Combo Mie Dada",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 1,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01608",
+          "menuName": "Paket Mie Dada",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 2,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 9,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 3
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "fried": {
+            "dadaPahaAtas": 45,
+            "pahaBawah": 18,
+            "sayap": 12
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 20,
+            "fried": 45,
+            "final": 12,
+            "available": 65,
+            "physicalUse": 53,
+            "pos": 52,
+            "difference": 1,
+            "status": "KURANG KETIK"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 12,
+            "fried": 18,
+            "final": 6,
+            "available": 30,
+            "physicalUse": 24,
+            "pos": 24,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 37,
+            "fried": 12,
+            "final": 10,
+            "available": 49,
+            "physicalUse": 39,
+            "pos": 39,
+            "difference": 0,
+            "status": "VALID"
+          }
+        ],
+        "totals": {
+          "opening": 69,
+          "fried": 75,
+          "final": 28,
+          "available": 144,
+          "physicalUse": 116,
+          "pos": 115,
+          "difference": 1
+        }
+      },
+      "savedAt": "2026-12-01T19:49:59.043Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-01-S1-1796154691019-004c70",
+      "date": "2026-12-01",
+      "shift": "1",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-01T19:50:57.033Z",
+      "inputSource": "WEB",
+      "friedPacks": 7,
+      "production": {
+        "wholeBags": 7,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 18
+        },
+        "fried": {
+          "dadaPahaAtas": 35,
+          "pahaBawah": 14,
+          "sayap": 32
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 5,
+        "pahaBawah": 1,
+        "sayap": 12
+      },
+      "fried": {
+        "dadaPahaAtas": 35,
+        "pahaBawah": 14,
+        "sayap": 32
+      },
+      "final": {
+        "dadaPahaAtas": 8,
+        "pahaBawah": 0,
+        "sayap": 27
+      },
+      "pos": {
+        "dadaPahaAtas": 32,
+        "pahaBawah": 15,
+        "sayap": 17
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 4,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 4,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 9,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 9,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 11,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 11,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 6,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 6,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 9,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 9,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 7,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 7,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 8,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 8
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 9,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 9
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 6,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 1,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01208",
+          "menuName": "Burger Chicken Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01404",
+          "menuName": "Saus Mentai",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01869",
+          "menuName": "Promo Paket Cuti",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01502",
+          "menuName": "Orange Good",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 7,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 18
+          },
+          "fried": {
+            "dadaPahaAtas": 35,
+            "pahaBawah": 14,
+            "sayap": 32
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 5,
+            "fried": 35,
+            "final": 8,
+            "available": 40,
+            "physicalUse": 32,
+            "pos": 32,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 1,
+            "fried": 14,
+            "final": 0,
+            "available": 15,
+            "physicalUse": 15,
+            "pos": 15,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 12,
+            "fried": 32,
+            "final": 27,
+            "available": 44,
+            "physicalUse": 17,
+            "pos": 17,
+            "difference": 0,
+            "status": "VALID"
+          }
+        ],
+        "totals": {
+          "opening": 18,
+          "fried": 81,
+          "final": 35,
+          "available": 99,
+          "physicalUse": 64,
+          "pos": 64,
+          "difference": 0
+        }
+      },
+      "savedAt": "2026-12-01T19:51:31.019Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-02-S1-1796155312308-550ff8",
+      "date": "2026-12-02",
+      "shift": "1",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-01T20:00:52.759Z",
+      "inputSource": "WEB",
+      "friedPacks": 4,
+      "production": {
+        "wholeBags": 4,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "fried": {
+          "dadaPahaAtas": 20,
+          "pahaBawah": 8,
+          "sayap": 8
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "fried": {
+        "dadaPahaAtas": 20,
+        "pahaBawah": 8,
+        "sayap": 8
+      },
+      "final": {
+        "dadaPahaAtas": 17,
+        "pahaBawah": 0,
+        "sayap": 0
+      },
+      "pos": {
+        "dadaPahaAtas": 15,
+        "pahaBawah": 3,
+        "sayap": 8
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 1,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 6,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 6,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 7,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 7
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 6,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 6,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 2,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 1,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 1
+          }
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 2,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 4,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "fried": {
+            "dadaPahaAtas": 20,
+            "pahaBawah": 8,
+            "sayap": 8
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 12,
+            "fried": 20,
+            "final": 17,
+            "available": 32,
+            "physicalUse": 15,
+            "pos": 15,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 6,
+            "fried": 8,
+            "final": 0,
+            "available": 14,
+            "physicalUse": 14,
+            "pos": 3,
+            "difference": 11,
+            "status": "KURANG KETIK"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 10,
+            "fried": 8,
+            "final": 0,
+            "available": 18,
+            "physicalUse": 18,
+            "pos": 8,
+            "difference": 10,
+            "status": "KURANG KETIK"
+          }
+        ],
+        "totals": {
+          "opening": 28,
+          "fried": 36,
+          "final": 17,
+          "available": 64,
+          "physicalUse": 47,
+          "pos": 26,
+          "difference": 21
+        }
+      },
+      "savedAt": "2026-12-01T20:01:52.308Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-02-S1-1796174360934-b80db2",
+      "date": "2026-12-02",
+      "shift": "1",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-02T01:18:39.412Z",
+      "inputSource": "WEB",
+      "friedPacks": 8,
+      "production": {
+        "wholeBags": 8,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 6
+        },
+        "fried": {
+          "dadaPahaAtas": 40,
+          "pahaBawah": 16,
+          "sayap": 22
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "fried": {
+        "dadaPahaAtas": 40,
+        "pahaBawah": 16,
+        "sayap": 22
+      },
+      "final": {
+        "dadaPahaAtas": 22,
+        "pahaBawah": 10,
+        "sayap": 20
+      },
+      "pos": {
+        "dadaPahaAtas": 30,
+        "pahaBawah": 12,
+        "sayap": 12
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 7,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 7,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 4,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 4,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 4,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 11,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 11,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 8,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 8
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 3,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 3,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 11,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 11,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 5,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 5,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 1,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 4,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 4
+          }
+        },
+        {
+          "menuCode": "MN-BKS01704",
+          "menuName": "Combo Nasi Dada",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 1,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 8,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 6
+          },
+          "fried": {
+            "dadaPahaAtas": 40,
+            "pahaBawah": 16,
+            "sayap": 22
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 12,
+            "fried": 40,
+            "final": 22,
+            "available": 52,
+            "physicalUse": 30,
+            "pos": 30,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 6,
+            "fried": 16,
+            "final": 10,
+            "available": 22,
+            "physicalUse": 12,
+            "pos": 12,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 10,
+            "fried": 22,
+            "final": 20,
+            "available": 32,
+            "physicalUse": 12,
+            "pos": 12,
+            "difference": 0,
+            "status": "VALID"
+          }
+        ],
+        "totals": {
+          "opening": 28,
+          "fried": 78,
+          "final": 52,
+          "available": 106,
+          "physicalUse": 54,
+          "pos": 54,
+          "difference": 0
+        }
+      },
+      "savedAt": "2026-12-02T01:19:20.934Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-02-S3-1796230315338-8f1908",
+      "date": "2026-12-02",
+      "shift": "3",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-02T16:50:50.170Z",
+      "inputSource": "WEB",
+      "friedPacks": 12,
+      "production": {
+        "wholeBags": 12,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 8
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "fried": {
+          "dadaPahaAtas": 60,
+          "pahaBawah": 24,
+          "sayap": 8
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 23,
+        "pahaBawah": 17,
+        "sayap": 34
+      },
+      "fried": {
+        "dadaPahaAtas": 60,
+        "pahaBawah": 24,
+        "sayap": 8
+      },
+      "final": {
+        "dadaPahaAtas": 14,
+        "pahaBawah": 8,
+        "sayap": 12
+      },
+      "pos": {
+        "dadaPahaAtas": 69,
+        "pahaBawah": 33,
+        "sayap": 30
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 23,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 23,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 23,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 23
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 9,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 9,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 9,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 9,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 26,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 26,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 9,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 14,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 14,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 15,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 15,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01208",
+          "menuName": "Burger Chicken Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 6,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 6
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 6,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01401",
+          "menuName": "Sambal Geprek",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01702",
+          "menuName": "Combo Nasi Paha Bawah",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 1,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 2,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01707",
+          "menuName": "Combo Mie Paha Atas",
+          "qty": 3,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 3,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01701",
+          "menuName": "Combo Nasi Sayap",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 1
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 12,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 8
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "fried": {
+            "dadaPahaAtas": 60,
+            "pahaBawah": 24,
+            "sayap": 8
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 23,
+            "fried": 60,
+            "final": 14,
+            "available": 83,
+            "physicalUse": 69,
+            "pos": 69,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 17,
+            "fried": 24,
+            "final": 8,
+            "available": 41,
+            "physicalUse": 33,
+            "pos": 33,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 34,
+            "fried": 8,
+            "final": 12,
+            "available": 42,
+            "physicalUse": 30,
+            "pos": 30,
+            "difference": 0,
+            "status": "VALID"
+          }
+        ],
+        "totals": {
+          "opening": 74,
+          "fried": 92,
+          "final": 34,
+          "available": 166,
+          "physicalUse": 132,
+          "pos": 132,
+          "difference": 0
+        }
+      },
+      "savedAt": "2026-12-02T16:51:55.338Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-02-SALL-1796232849674-cd4988",
+      "date": "2026-12-02",
+      "shift": "ALL",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-02T17:32:38.391Z",
+      "inputSource": "WEB",
+      "friedPacks": 29,
+      "production": {
+        "wholeBags": 29,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 0
+        },
+        "fried": {
+          "dadaPahaAtas": 145,
+          "pahaBawah": 58,
+          "sayap": 58
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 13,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "fried": {
+        "dadaPahaAtas": 145,
+        "pahaBawah": 58,
+        "sayap": 58
+      },
+      "final": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 8,
+        "sayap": 12
+      },
+      "pos": {
+        "dadaPahaAtas": 146,
+        "pahaBawah": 56,
+        "sayap": 46
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 39,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 39,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 27,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 27,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 19,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 7,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 36,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 36,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 17,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 17
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 50,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 50,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 25,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 25,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 16,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 4,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 16,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 16,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 6,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 2,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 28,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 28
+          }
+        },
+        {
+          "menuCode": "MN-BKS01704",
+          "menuName": "Combo Nasi Dada",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 2,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01401",
+          "menuName": "Sambal Geprek",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01607",
+          "menuName": "Paket Mie Paha Atas",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 1,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01304",
+          "menuName": "Hotsis",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01203",
+          "menuName": "Burger Cheese",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01208",
+          "menuName": "Burger Chicken Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01702",
+          "menuName": "Combo Nasi Paha Bawah",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 1,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 2,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01707",
+          "menuName": "Combo Mie Paha Atas",
+          "qty": 3,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 3,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01701",
+          "menuName": "Combo Nasi Sayap",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 1
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 29,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          },
+          "fried": {
+            "dadaPahaAtas": 145,
+            "pahaBawah": 58,
+            "sayap": 58
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 13,
+            "fried": 145,
+            "final": 12,
+            "available": 158,
+            "physicalUse": 146,
+            "pos": 146,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 6,
+            "fried": 58,
+            "final": 8,
+            "available": 64,
+            "physicalUse": 56,
+            "pos": 56,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 10,
+            "fried": 58,
+            "final": 12,
+            "available": 68,
+            "physicalUse": 56,
+            "pos": 46,
+            "difference": 10,
+            "status": "KURANG KETIK"
+          }
+        ],
+        "totals": {
+          "opening": 29,
+          "fried": 261,
+          "final": 32,
+          "available": 290,
+          "physicalUse": 258,
+          "pos": 248,
+          "difference": 10
+        }
+      },
+      "savedAt": "2026-12-02T17:34:09.674Z",
+      "provisional": false
+    },
+    {
+      "id": "2026-12-02-SALL-1796232991974-e0c885",
+      "date": "2026-12-02",
+      "shift": "ALL",
+      "outletCode": "OT-CCK30247",
+      "fetchedAt": "2026-12-02T17:32:38.391Z",
+      "inputSource": "WEB",
+      "friedPacks": 29,
+      "production": {
+        "wholeBags": 29,
+        "dismantledBags": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 8
+        },
+        "extraPieces": {
+          "dadaPahaAtas": 0,
+          "pahaBawah": 0,
+          "sayap": 6
+        },
+        "fried": {
+          "dadaPahaAtas": 145,
+          "pahaBawah": 58,
+          "sayap": 48
+        }
+      },
+      "opening": {
+        "dadaPahaAtas": 13,
+        "pahaBawah": 6,
+        "sayap": 10
+      },
+      "fried": {
+        "dadaPahaAtas": 145,
+        "pahaBawah": 58,
+        "sayap": 48
+      },
+      "final": {
+        "dadaPahaAtas": 12,
+        "pahaBawah": 8,
+        "sayap": 12
+      },
+      "pos": {
+        "dadaPahaAtas": 146,
+        "pahaBawah": 56,
+        "sayap": 46
+      },
+      "audit": [
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 39,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 39,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 27,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 27,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 19,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 7,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 36,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 36,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 17,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 17
+          }
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 50,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 50,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 25,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 25,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 16,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 4,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 16,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 16,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 6,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 2,
+          "status": "EXCLUDED",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 28,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 28
+          }
+        },
+        {
+          "menuCode": "MN-BKS01704",
+          "menuName": "Combo Nasi Dada",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 2,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01401",
+          "menuName": "Sambal Geprek",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01607",
+          "menuName": "Paket Mie Paha Atas",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 1,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01304",
+          "menuName": "Hotsis",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01203",
+          "menuName": "Burger Cheese",
+          "qty": 2,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 3,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01208",
+          "menuName": "Burger Chicken Premium Cheese",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01702",
+          "menuName": "Combo Nasi Paha Bawah",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 1,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 1,
+          "status": "NON_CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 2,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 2,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01707",
+          "menuName": "Combo Mie Paha Atas",
+          "qty": 3,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 3,
+            "pahaBawah": 0,
+            "sayap": 0
+          }
+        },
+        {
+          "menuCode": "MN-BKS01701",
+          "menuName": "Combo Nasi Sayap",
+          "qty": 1,
+          "status": "CHICKEN",
+          "pieces": {
+            "dada": 0,
+            "pahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 1
+          }
+        }
+      ],
+      "result": {
+        "production": {
+          "wholeBags": 29,
+          "dismantledBags": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 8
+          },
+          "extraPieces": {
+            "dadaPahaAtas": 0,
+            "pahaBawah": 0,
+            "sayap": 6
+          },
+          "fried": {
+            "dadaPahaAtas": 145,
+            "pahaBawah": 58,
+            "sayap": 48
+          }
+        },
+        "rows": [
+          {
+            "group": "dadaPahaAtas",
+            "label": "Dada/Paha Atas",
+            "opening": 13,
+            "fried": 145,
+            "final": 12,
+            "available": 158,
+            "physicalUse": 146,
+            "pos": 146,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "pahaBawah",
+            "label": "Paha Bawah",
+            "opening": 6,
+            "fried": 58,
+            "final": 8,
+            "available": 64,
+            "physicalUse": 56,
+            "pos": 56,
+            "difference": 0,
+            "status": "VALID"
+          },
+          {
+            "group": "sayap",
+            "label": "Sayap",
+            "opening": 10,
+            "fried": 48,
+            "final": 12,
+            "available": 58,
+            "physicalUse": 46,
+            "pos": 46,
+            "difference": 0,
+            "status": "VALID"
+          }
+        ],
+        "totals": {
+          "opening": 29,
+          "fried": 251,
+          "final": 32,
+          "available": 280,
+          "physicalUse": 248,
+          "pos": 248,
+          "difference": 0
+        }
+      },
+      "savedAt": "2026-12-02T17:36:31.974Z",
+      "provisional": false
+    }
+  ]
+}

@@ -1,0 +1,1379 @@
+{
+"data": {
+"branch_code": "OT-CCK30247",
+"sales_date": "2026-10-29",
+"sales_total": 4519674,
+"sales_count": 178,
+"sales_cash": 2652500,
+"sales_non_cash": 1867174,
+"sales_shift": [
+{
+"shift": "1",
+"sales_total": 1361500,
+"sales_count": 58,
+"sales_cash": 1026500,
+"sales_non_cash": 335000,
+"detail": {
+"MN-BKS01102": {
+"menu_code": "MN-BKS01102",
+"menu_name": "Ayam Paha Bawah",
+"total_qty": 14,
+"total_sales": 160000,
+"total_discount": 0
+},
+"MN-BKS01101": {
+"menu_code": "MN-BKS01101",
+"menu_name": "Ayam Sayap",
+"total_qty": 10,
+"total_sales": 105000,
+"total_discount": 0
+},
+"MN-BKS01103": {
+"menu_code": "MN-BKS01103",
+"menu_name": "Ayam Paha Atas",
+"total_qty": 9,
+"total_sales": 122000,
+"total_discount": 0
+},
+"MN-BKS01604": {
+"menu_code": "MN-BKS01604",
+"menu_name": "Paket Nasi Dada",
+"total_qty": 9,
+"total_sales": 154000,
+"total_discount": 0
+},
+"MN-BKS01301": {
+"menu_code": "MN-BKS01301",
+"menu_name": "Nasi",
+"total_qty": 8,
+"total_sales": 40000,
+"total_discount": 0
+},
+"MN-BKS01602": {
+"menu_code": "MN-BKS01602",
+"menu_name": "Paket Nasi Paha Bawah",
+"total_qty": 11,
+"total_sales": 154000,
+"total_discount": 0
+},
+"MN-BKS01104": {
+"menu_code": "MN-BKS01104",
+"menu_name": "Ayam Dada",
+"total_qty": 18,
+"total_sales": 242000,
+"total_discount": 0
+},
+"MN-BKS01404": {
+"menu_code": "MN-BKS01404",
+"menu_name": "Saus Mentai",
+"total_qty": 3,
+"total_sales": 10500,
+"total_discount": 0
+},
+"MN-BKS01603": {
+"menu_code": "MN-BKS01603",
+"menu_name": "Paket Nasi Paha Atas",
+"total_qty": 8,
+"total_sales": 138000,
+"total_discount": 0
+},
+"MN-BKS01403": {
+"menu_code": "MN-BKS01403",
+"menu_name": "Saus Sadazz",
+"total_qty": 4,
+"total_sales": 14000,
+"total_discount": 0
+},
+"MN-BKS01504": {
+"menu_code": "MN-BKS01504",
+"menu_name": "Teh Kotak",
+"total_qty": 1,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01106": {
+"menu_code": "MN-BKS01106",
+"menu_name": "Chicken Extra",
+"total_qty": 1,
+"total_sales": 67000,
+"total_discount": 0
+},
+"MN-BKS01601": {
+"menu_code": "MN-BKS01601",
+"menu_name": "Paket Nasi Sayap",
+"total_qty": 6,
+"total_sales": 78000,
+"total_discount": 0
+},
+"MN-BKS01999": {
+"menu_code": "MN-BKS01999",
+"menu_name": "Kantong Plastik",
+"total_qty": 2,
+"total_sales": 0,
+"total_discount": 0
+},
+"MN-BKS01863": {
+"menu_code": "MN-BKS01863",
+"menu_name": "Bansos Sayap",
+"total_qty": 4,
+"total_sales": 73000,
+"total_discount": 0
+}
+},
+"detail_variant": {
+"MN-BKS01102.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.sadas-level-1.take-away",
+"total_qty": 1,
+"total_sales": 13000,
+"total_discount": 0
+},
+"MN-BKS01101.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.celup-bakar.take-away",
+"total_qty": 3,
+"total_sales": 39000,
+"total_discount": 0
+},
+"MN-BKS01103.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.celup-bakar.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01604.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.original.take-away",
+"total_qty": 4,
+"total_sales": 64000,
+"total_discount": 0
+},
+"MN-BKS01301.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01301.original.take-away",
+"total_qty": 8,
+"total_sales": 40000,
+"total_discount": 0
+},
+"MN-BKS01602.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.original.take-away",
+"total_qty": 11,
+"total_sales": 154000,
+"total_discount": 0
+},
+"MN-BKS01604.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.sadas-level-2.take-away",
+"total_qty": 3,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01104.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.original.take-away",
+"total_qty": 15,
+"total_sales": 195000,
+"total_discount": 0
+},
+"MN-BKS01404.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01404.original.take-away",
+"total_qty": 3,
+"total_sales": 10500,
+"total_discount": 0
+},
+"MN-BKS01603.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.original.take-away",
+"total_qty": 3,
+"total_sales": 48000,
+"total_discount": 0
+},
+"MN-BKS01603.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sadas-level-1.take-away",
+"total_qty": 3,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01603.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sambal-geprek.take-away",
+"total_qty": 2,
+"total_sales": 36000,
+"total_discount": 0
+},
+"MN-BKS01604.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.sadas-level-1.take-away",
+"total_qty": 1,
+"total_sales": 18000,
+"total_discount": 0
+},
+"MN-BKS01101.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.original.take-away",
+"total_qty": 6,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01103.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.original.take-away",
+"total_qty": 7,
+"total_sales": 91000,
+"total_discount": 0
+},
+"MN-BKS01403.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01403.original.take-away",
+"total_qty": 4,
+"total_sales": 14000,
+"total_discount": 0
+},
+"MN-BKS01104.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.celup-bakar.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01101.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 12000,
+"total_discount": 0
+},
+"MN-BKS01104.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01504.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01504.original.take-away",
+"total_qty": 1,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01106.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01106.original.take-away",
+"total_qty": 1,
+"total_sales": 67000,
+"total_discount": 0
+},
+"MN-BKS01102.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.original.take-away",
+"total_qty": 8,
+"total_sales": 80000,
+"total_discount": 0
+},
+"MN-BKS01601.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01601.original.take-away",
+"total_qty": 6,
+"total_sales": 78000,
+"total_discount": 0
+},
+"MN-BKS01604.sadas-level-3.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.sadas-level-3.take-away",
+"total_qty": 1,
+"total_sales": 18000,
+"total_discount": 0
+},
+"MN-BKS01103.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.sadas-level-1.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01104.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.sambal-geprek.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01102.sadas-level-3.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.sadas-level-3.take-away",
+"total_qty": 3,
+"total_sales": 39000,
+"total_discount": 0
+},
+"MN-BKS01102.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.celup-bakar.take-away",
+"total_qty": 2,
+"total_sales": 28000,
+"total_discount": 0
+},
+"MN-BKS01999.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01999.celup-bakar.take-away",
+"total_qty": 2,
+"total_sales": 0,
+"total_discount": 0
+},
+"MN-BKS01863.bansos-sayap-esteh-lv-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01863.bansos-sayap-esteh-lv-2.take-away",
+"total_qty": 1,
+"total_sales": 22000,
+"total_discount": 0
+},
+"MN-BKS01863.bansos-sayap-lv-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01863.bansos-sayap-lv-2.take-away",
+"total_qty": 3,
+"total_sales": 51000,
+"total_discount": 0
+}
+},
+"detail_class": {
+"take-away": {
+"menu_class_code": "take-away",
+"total_qty": 108,
+"total_sales": 1361500,
+"total_discount": 0
+}
+},
+"detail_payment": {
+"shopeepay": {
+"payment_code": "shopeepay",
+"total_qty": 0,
+"total_sales": 335000,
+"total_discount": 0
+},
+"cash": {
+"payment_code": "cash",
+"total_qty": 0,
+"total_sales": 1026500,
+"total_discount": 0
+}
+}
+},
+{
+"shift": "2",
+"sales_total": 1193674,
+"sales_count": 48,
+"sales_cash": 764000,
+"sales_non_cash": 429674,
+"detail": {
+"MN-BKS01104": {
+"menu_code": "MN-BKS01104",
+"menu_name": "Ayam Dada",
+"total_qty": 18,
+"total_sales": 281000,
+"total_discount": 0
+},
+"MN-BKS01102": {
+"menu_code": "MN-BKS01102",
+"menu_name": "Ayam Paha Bawah",
+"total_qty": 11,
+"total_sales": 110000,
+"total_discount": 0
+},
+"MN-BKS01101": {
+"menu_code": "MN-BKS01101",
+"menu_name": "Ayam Sayap",
+"total_qty": 9,
+"total_sales": 85500,
+"total_discount": 0
+},
+"MN-BKS01602": {
+"menu_code": "MN-BKS01602",
+"menu_name": "Paket Nasi Paha Bawah",
+"total_qty": 3,
+"total_sales": 46000,
+"total_discount": 0
+},
+"MN-BKS01301": {
+"menu_code": "MN-BKS01301",
+"menu_name": "Nasi",
+"total_qty": 5,
+"total_sales": 25000,
+"total_discount": 0
+},
+"MN-BKS01604": {
+"menu_code": "MN-BKS01604",
+"menu_name": "Paket Nasi Dada",
+"total_qty": 6,
+"total_sales": 102000,
+"total_discount": 0
+},
+"MN-BKS01103": {
+"menu_code": "MN-BKS01103",
+"menu_name": "Ayam Paha Atas",
+"total_qty": 12,
+"total_sales": 184000,
+"total_discount": 0
+},
+"MN-BKS01603": {
+"menu_code": "MN-BKS01603",
+"menu_name": "Paket Nasi Paha Atas",
+"total_qty": 3,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01201": {
+"menu_code": "MN-BKS01201",
+"menu_name": "Burger Hamer",
+"total_qty": 5,
+"total_sales": 57000,
+"total_discount": 0
+},
+"MN-BKS01702": {
+"menu_code": "MN-BKS01702",
+"menu_name": "Combo Nasi Paha Bawah",
+"total_qty": 1,
+"total_sales": 24500,
+"total_discount": 0
+},
+"MN-BKS01999": {
+"menu_code": "MN-BKS01999",
+"menu_name": "Kantong Plastik",
+"total_qty": 4,
+"total_sales": 8000,
+"total_discount": 0
+},
+"MN-BKS01106": {
+"menu_code": "MN-BKS01106",
+"menu_name": "Chicken Extra",
+"total_qty": 2,
+"total_sales": 160000,
+"total_discount": 0
+},
+"MN-BKS01703": {
+"menu_code": "MN-BKS01703",
+"menu_name": "Combo Nasi Paha Atas",
+"total_qty": 1,
+"total_sales": 16898,
+"total_discount": 0
+},
+"MN-BKS01701": {
+"menu_code": "MN-BKS01701",
+"menu_name": "Combo Nasi Sayap",
+"total_qty": 2,
+"total_sales": 28776,
+"total_discount": 0
+},
+"MN-BKS01403": {
+"menu_code": "MN-BKS01403",
+"menu_name": "Saus Sadazz",
+"total_qty": 2,
+"total_sales": 11000,
+"total_discount": 0
+}
+},
+"detail_variant": {
+"MN-BKS01104.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.celup-bakar.take-away",
+"total_qty": 4,
+"total_sales": 64000,
+"total_discount": 0
+},
+"MN-BKS01104.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.original.take-away",
+"total_qty": 7,
+"total_sales": 91000,
+"total_discount": 0
+},
+"MN-BKS01104.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.sambal-geprek.take-away",
+"total_qty": 3,
+"total_sales": 48000,
+"total_discount": 0
+},
+"MN-BKS01102.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.original.take-away",
+"total_qty": 11,
+"total_sales": 110000,
+"total_discount": 0
+},
+"MN-BKS01101.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.original.take-away",
+"total_qty": 7,
+"total_sales": 63000,
+"total_discount": 0
+},
+"MN-BKS01602.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.sambal-geprek.take-away",
+"total_qty": 2,
+"total_sales": 32000,
+"total_discount": 0
+},
+"MN-BKS01301.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01301.original.take-away",
+"total_qty": 5,
+"total_sales": 25000,
+"total_discount": 0
+},
+"MN-BKS01604.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.original.take-away",
+"total_qty": 3,
+"total_sales": 48000,
+"total_discount": 0
+},
+"MN-BKS01602.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.original.take-away",
+"total_qty": 1,
+"total_sales": 14000,
+"total_discount": 0
+},
+"MN-BKS01604.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.sambal-geprek.take-away",
+"total_qty": 3,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01103.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.celup-bakar.take-away",
+"total_qty": 6,
+"total_sales": 96000,
+"total_discount": 0
+},
+"MN-BKS01603.sadas-level-3.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sadas-level-3.take-away",
+"total_qty": 1,
+"total_sales": 18000,
+"total_discount": 0
+},
+"MN-BKS01103.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01201.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01201.original.grab-food",
+"total_qty": 1,
+"total_sales": 13500,
+"total_discount": 0
+},
+"MN-BKS01702.sadas-level-1.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01702.sadas-level-1.grab-food",
+"total_qty": 1,
+"total_sales": 24500,
+"total_discount": 0
+},
+"MN-BKS01104.sadas-level-2.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01104.sadas-level-2.shopee-food",
+"total_qty": 1,
+"total_sales": 21000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-1.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-1.shopee-food",
+"total_qty": 1,
+"total_sales": 2000,
+"total_discount": 0
+},
+"MN-BKS01106.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01106.original.take-away",
+"total_qty": 1,
+"total_sales": 67000,
+"total_discount": 0
+},
+"MN-BKS01101.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01101.original.shopee-food",
+"total_qty": 1,
+"total_sales": 12500,
+"total_discount": 0
+},
+"MN-BKS01103.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01103.original.shopee-food",
+"total_qty": 1,
+"total_sales": 18000,
+"total_discount": 0
+},
+"MN-BKS01104.sadas-level-3.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01104.sadas-level-3.shopee-food",
+"total_qty": 1,
+"total_sales": 21000,
+"total_discount": 0
+},
+"MN-BKS01201.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01201.original.shopee-food",
+"total_qty": 1,
+"total_sales": 13500,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.shopee-food",
+"total_qty": 2,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01603.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sambal-geprek.take-away",
+"total_qty": 2,
+"total_sales": 36000,
+"total_discount": 0
+},
+"MN-BKS01103.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.original.take-away",
+"total_qty": 3,
+"total_sales": 39000,
+"total_discount": 0
+},
+"MN-BKS01201.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01201.original.take-away",
+"total_qty": 3,
+"total_sales": 30000,
+"total_discount": 0
+},
+"MN-BKS01703.celup-bakar-es-teh.qpon-merchant": {
+"menu_class_code": "qpon-merchant",
+"menu_detail_code": "MN-BKS01703.celup-bakar-es-teh.qpon-merchant",
+"total_qty": 1,
+"total_sales": 16898,
+"total_discount": 0
+},
+"MN-BKS01701.geprek-es-teh.qpon-merchant": {
+"menu_class_code": "qpon-merchant",
+"menu_detail_code": "MN-BKS01701.geprek-es-teh.qpon-merchant",
+"total_qty": 1,
+"total_sales": 14241,
+"total_discount": 0
+},
+"MN-BKS01701.celup-bakar-es-teh.qpon-merchant": {
+"menu_class_code": "qpon-merchant",
+"menu_detail_code": "MN-BKS01701.celup-bakar-es-teh.qpon-merchant",
+"total_qty": 1,
+"total_sales": 14535,
+"total_discount": 0
+},
+"MN-BKS01104.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01103.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.sambal-geprek.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01106.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01106.original.shopee-food",
+"total_qty": 1,
+"total_sales": 93000,
+"total_discount": 0
+},
+"MN-BKS01403.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01403.original.shopee-food",
+"total_qty": 2,
+"total_sales": 11000,
+"total_discount": 0
+},
+"MN-BKS01101.original.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01101.original.go-food",
+"total_qty": 1,
+"total_sales": 10000,
+"total_discount": 0
+},
+"MN-BKS01104.sadas-level-2.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01104.sadas-level-2.go-food",
+"total_qty": 1,
+"total_sales": 21000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.go-food",
+"total_qty": 1,
+"total_sales": 2000,
+"total_discount": 0
+}
+},
+"detail_class": {
+"take-away": {
+"menu_class_code": "take-away",
+"total_qty": 65,
+"total_sales": 881000,
+"total_discount": 0
+},
+"grab-food": {
+"menu_class_code": "grab-food",
+"total_qty": 2,
+"total_sales": 38000,
+"total_discount": 0
+},
+"shopee-food": {
+"menu_class_code": "shopee-food",
+"total_qty": 11,
+"total_sales": 196000,
+"total_discount": 0
+},
+"qpon-merchant": {
+"menu_class_code": "qpon-merchant",
+"total_qty": 3,
+"total_sales": 45674,
+"total_discount": 0
+},
+"go-food": {
+"menu_class_code": "go-food",
+"total_qty": 3,
+"total_sales": 33000,
+"total_discount": 0
+}
+},
+"detail_payment": {
+"cash": {
+"payment_code": "cash",
+"total_qty": 0,
+"total_sales": 764000,
+"total_discount": 0
+},
+"shopeepay": {
+"payment_code": "shopeepay",
+"total_qty": 0,
+"total_sales": 117000,
+"total_discount": 0
+},
+"grabfood": {
+"payment_code": "grabfood",
+"total_qty": 0,
+"total_sales": 38000,
+"total_discount": 0
+},
+"shopeefood": {
+"payment_code": "shopeefood",
+"total_qty": 0,
+"total_sales": 196000,
+"total_discount": 0
+},
+"qpon": {
+"payment_code": "qpon",
+"total_qty": 0,
+"total_sales": 45674,
+"total_discount": 0
+},
+"gofood": {
+"payment_code": "gofood",
+"total_qty": 0,
+"total_sales": 33000,
+"total_discount": 0
+}
+}
+},
+{
+"shift": "3",
+"sales_total": 1964500,
+"sales_count": 72,
+"sales_cash": 862000,
+"sales_non_cash": 1102500,
+"detail": {
+"MN-BKS01101": {
+"menu_code": "MN-BKS01101",
+"menu_name": "Ayam Sayap",
+"total_qty": 17,
+"total_sales": 167000,
+"total_discount": 0
+},
+"MN-BKS01104": {
+"menu_code": "MN-BKS01104",
+"menu_name": "Ayam Dada",
+"total_qty": 25,
+"total_sales": 349000,
+"total_discount": 0
+},
+"MN-BKS01102": {
+"menu_code": "MN-BKS01102",
+"menu_name": "Ayam Paha Bawah",
+"total_qty": 16,
+"total_sales": 172000,
+"total_discount": 0
+},
+"MN-BKS01602": {
+"menu_code": "MN-BKS01602",
+"menu_name": "Paket Nasi Paha Bawah",
+"total_qty": 5,
+"total_sales": 74000,
+"total_discount": 0
+},
+"MN-BKS01604": {
+"menu_code": "MN-BKS01604",
+"menu_name": "Paket Nasi Dada",
+"total_qty": 12,
+"total_sales": 254000,
+"total_discount": 0
+},
+"MN-BKS01301": {
+"menu_code": "MN-BKS01301",
+"menu_name": "Nasi",
+"total_qty": 5,
+"total_sales": 27000,
+"total_discount": 0
+},
+"MN-BKS01603": {
+"menu_code": "MN-BKS01603",
+"menu_name": "Paket Nasi Paha Atas",
+"total_qty": 10,
+"total_sales": 176000,
+"total_discount": 0
+},
+"MN-BKS01999": {
+"menu_code": "MN-BKS01999",
+"menu_name": "Kantong Plastik",
+"total_qty": 12,
+"total_sales": 16500,
+"total_discount": 0
+},
+"MN-BKS01103": {
+"menu_code": "MN-BKS01103",
+"menu_name": "Ayam Paha Atas",
+"total_qty": 9,
+"total_sales": 145000,
+"total_discount": 0
+},
+"MN-BKS01702": {
+"menu_code": "MN-BKS01702",
+"menu_name": "Combo Nasi Paha Bawah",
+"total_qty": 2,
+"total_sales": 38000,
+"total_discount": 0
+},
+"MN-BKS01106": {
+"menu_code": "MN-BKS01106",
+"menu_name": "Chicken Extra",
+"total_qty": 3,
+"total_sales": 253000,
+"total_discount": 0
+},
+"MN-BKS01201": {
+"menu_code": "MN-BKS01201",
+"menu_name": "Burger Hamer",
+"total_qty": 6,
+"total_sales": 77500,
+"total_discount": 0
+},
+"MN-BKS01401": {
+"menu_code": "MN-BKS01401",
+"menu_name": "Sambal Geprek",
+"total_qty": 2,
+"total_sales": 8500,
+"total_discount": 0
+},
+"MN-BKS01601": {
+"menu_code": "MN-BKS01601",
+"menu_name": "Paket Nasi Sayap",
+"total_qty": 8,
+"total_sales": 108000,
+"total_discount": 0
+},
+"MN-BKS01203": {
+"menu_code": "MN-BKS01203",
+"menu_name": "Burger Cheese",
+"total_qty": 2,
+"total_sales": 30000,
+"total_discount": 0
+},
+"MN-BKS01403": {
+"menu_code": "MN-BKS01403",
+"menu_name": "Saus Sadazz",
+"total_qty": 1,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01502": {
+"menu_code": "MN-BKS01502",
+"menu_name": "Orange Good",
+"total_qty": 1,
+"total_sales": 10000,
+"total_discount": 0
+},
+"MN-BKS01205": {
+"menu_code": "MN-BKS01205",
+"menu_name": "Burger Premium Cheese",
+"total_qty": 1,
+"total_sales": 25000,
+"total_discount": 0
+},
+"MN-BKS01504": {
+"menu_code": "MN-BKS01504",
+"menu_name": "Teh Kotak",
+"total_qty": 1,
+"total_sales": 7000,
+"total_discount": 0
+},
+"MN-BKS01704": {
+"menu_code": "MN-BKS01704",
+"menu_name": "Combo Nasi Dada",
+"total_qty": 1,
+"total_sales": 23000,
+"total_discount": 0
+}
+},
+"detail_variant": {
+"MN-BKS01101.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.original.take-away",
+"total_qty": 13,
+"total_sales": 117000,
+"total_discount": 0
+},
+"MN-BKS01104.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.original.take-away",
+"total_qty": 17,
+"total_sales": 221000,
+"total_discount": 0
+},
+"MN-BKS01102.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.original.take-away",
+"total_qty": 13,
+"total_sales": 130000,
+"total_discount": 0
+},
+"MN-BKS01602.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.original.take-away",
+"total_qty": 3,
+"total_sales": 42000,
+"total_discount": 0
+},
+"MN-BKS01104.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.celup-bakar.take-away",
+"total_qty": 5,
+"total_sales": 80000,
+"total_discount": 0
+},
+"MN-BKS01604.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.original.take-away",
+"total_qty": 4,
+"total_sales": 64000,
+"total_discount": 0
+},
+"MN-BKS01602.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.sadas-level-1.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01301.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01301.original.take-away",
+"total_qty": 4,
+"total_sales": 20000,
+"total_discount": 0
+},
+"MN-BKS01603.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.original.take-away",
+"total_qty": 4,
+"total_sales": 64000,
+"total_discount": 0
+},
+"MN-BKS01999.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01999.celup-bakar.take-away",
+"total_qty": 3,
+"total_sales": 0,
+"total_discount": 0
+},
+"MN-BKS01103.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.celup-bakar.take-away",
+"total_qty": 2,
+"total_sales": 32000,
+"total_discount": 0
+},
+"MN-BKS01103.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.original.take-away",
+"total_qty": 4,
+"total_sales": 52000,
+"total_discount": 0
+},
+"MN-BKS01604.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01604.sambal-geprek.take-away",
+"total_qty": 1,
+"total_sales": 18000,
+"total_discount": 0
+},
+"MN-BKS01603.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sambal-geprek.take-away",
+"total_qty": 2,
+"total_sales": 36000,
+"total_discount": 0
+},
+"MN-BKS01702.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01702.original.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01604.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01604.original.shopee-food",
+"total_qty": 1,
+"total_sales": 22000,
+"total_discount": 0
+},
+"MN-BKS01604.sambal-geprek.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01604.sambal-geprek.shopee-food",
+"total_qty": 3,
+"total_sales": 75000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.shopee-food",
+"total_qty": 5,
+"total_sales": 10000,
+"total_discount": 0
+},
+"MN-BKS01106.original.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01106.original.go-food",
+"total_qty": 1,
+"total_sales": 93000,
+"total_discount": 0
+},
+"MN-BKS01201.original.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01201.original.go-food",
+"total_qty": 4,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.go-food": {
+"menu_class_code": "go-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.go-food",
+"total_qty": 1,
+"total_sales": 2000,
+"total_discount": 0
+},
+"MN-BKS01106.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01106.original.take-away",
+"total_qty": 1,
+"total_sales": 67000,
+"total_discount": 0
+},
+"MN-BKS01401.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01401.original.take-away",
+"total_qty": 1,
+"total_sales": 4500,
+"total_discount": 0
+},
+"MN-BKS01103.sadas-level-3.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01103.sadas-level-3.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01601.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01601.original.take-away",
+"total_qty": 6,
+"total_sales": 78000,
+"total_discount": 0
+},
+"MN-BKS01104.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01104.sambal-geprek.take-away",
+"total_qty": 3,
+"total_sales": 48000,
+"total_discount": 0
+},
+"MN-BKS01203.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01203.original.take-away",
+"total_qty": 2,
+"total_sales": 30000,
+"total_discount": 0
+},
+"MN-BKS01106.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01106.original.shopee-food",
+"total_qty": 1,
+"total_sales": 93000,
+"total_discount": 0
+},
+"MN-BKS01201.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01201.original.shopee-food",
+"total_qty": 1,
+"total_sales": 13500,
+"total_discount": 0
+},
+"MN-BKS01601.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01601.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01602.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01602.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 16000,
+"total_discount": 0
+},
+"MN-BKS01101.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.sadas-level-1.take-away",
+"total_qty": 2,
+"total_sales": 24000,
+"total_discount": 0
+},
+"MN-BKS01101.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01101.celup-bakar.take-away",
+"total_qty": 2,
+"total_sales": 26000,
+"total_discount": 0
+},
+"MN-BKS01603.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01603.sadas-level-2.take-away",
+"total_qty": 3,
+"total_sales": 54000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.take-away",
+"total_qty": 1,
+"total_sales": 500,
+"total_discount": 0
+},
+"MN-BKS01103.celup-bakar.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01103.celup-bakar.grab-food",
+"total_qty": 2,
+"total_sales": 46000,
+"total_discount": 0
+},
+"MN-BKS01999.sadas-level-2.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01999.sadas-level-2.grab-food",
+"total_qty": 2,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01301.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01301.original.grab-food",
+"total_qty": 1,
+"total_sales": 7000,
+"total_discount": 0
+},
+"MN-BKS01401.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01401.original.grab-food",
+"total_qty": 1,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01403.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01403.original.grab-food",
+"total_qty": 1,
+"total_sales": 4000,
+"total_discount": 0
+},
+"MN-BKS01502.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01502.original.grab-food",
+"total_qty": 1,
+"total_sales": 10000,
+"total_discount": 0
+},
+"MN-BKS01604.original.grab-food": {
+"menu_class_code": "grab-food",
+"menu_detail_code": "MN-BKS01604.original.grab-food",
+"total_qty": 1,
+"total_sales": 22000,
+"total_discount": 0
+},
+"MN-BKS01102.celup-bakar.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.celup-bakar.take-away",
+"total_qty": 2,
+"total_sales": 28000,
+"total_discount": 0
+},
+"MN-BKS01205.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01205.original.shopee-food",
+"total_qty": 1,
+"total_sales": 25000,
+"total_discount": 0
+},
+"MN-BKS01504.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01504.original.shopee-food",
+"total_qty": 1,
+"total_sales": 7000,
+"total_discount": 0
+},
+"MN-BKS01601.sadas-level-1.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01601.sadas-level-1.take-away",
+"total_qty": 1,
+"total_sales": 15000,
+"total_discount": 0
+},
+"MN-BKS01604.sambal-madura.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01604.sambal-madura.shopee-food",
+"total_qty": 2,
+"total_sales": 53000,
+"total_discount": 0
+},
+"MN-BKS01702.geprek-orange.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01702.geprek-orange.take-away",
+"total_qty": 1,
+"total_sales": 22000,
+"total_discount": 0
+},
+"MN-BKS01201.original.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01201.original.take-away",
+"total_qty": 1,
+"total_sales": 10000,
+"total_discount": 0
+},
+"MN-BKS01603.original.shopee-food": {
+"menu_class_code": "shopee-food",
+"menu_detail_code": "MN-BKS01603.original.shopee-food",
+"total_qty": 1,
+"total_sales": 22000,
+"total_discount": 0
+},
+"MN-BKS01102.sambal-geprek.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01102.sambal-geprek.take-away",
+"total_qty": 1,
+"total_sales": 14000,
+"total_discount": 0
+},
+"MN-BKS01704.sadas-level-1-es-teh.take-away": {
+"menu_class_code": "take-away",
+"menu_detail_code": "MN-BKS01704.sadas-level-1-es-teh.take-away",
+"total_qty": 1,
+"total_sales": 23000,
+"total_discount": 0
+}
+},
+"detail_class": {
+"take-away": {
+"menu_class_code": "take-away",
+"total_qty": 108,
+"total_sales": 1398000,
+"total_discount": 0
+},
+"shopee-food": {
+"menu_class_code": "shopee-food",
+"total_qty": 16,
+"total_sales": 320500,
+"total_discount": 0
+},
+"go-food": {
+"menu_class_code": "go-food",
+"total_qty": 6,
+"total_sales": 149000,
+"total_discount": 0
+},
+"grab-food": {
+"menu_class_code": "grab-food",
+"total_qty": 9,
+"total_sales": 97000,
+"total_discount": 0
+}
+},
+"detail_payment": {
+"cash": {
+"payment_code": "cash",
+"total_qty": 0,
+"total_sales": 862000,
+"total_discount": 0
+},
+"shopeepay": {
+"payment_code": "shopeepay",
+"total_qty": 0,
+"total_sales": 536000,
+"total_discount": 0
+},
+"shopeefood": {
+"payment_code": "shopeefood",
+"total_qty": 0,
+"total_sales": 320500,
+"total_discount": 0
+},
+"gofood": {
+"payment_code": "gofood",
+"total_qty": 0,
+"total_sales": 149000,
+"total_discount": 0
+},
+"grabfood": {
+"payment_code": "grabfood",
+"total_qty": 0,
+"total_sales": 97000,
+"total_discount": 0
+}
+}
+}
+]
+},
+"message": "Data berhasil dikumpulkan"
+}

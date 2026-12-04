@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#8e241f">
+    <meta name="description" content="Aplikasi operasional closing Lazatto Chicken.">
+    <title>Lazatto Chicken — Closing</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body data-screen="loading">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Lazatto Chicken, Dashboard">
+        <span class="brand-mark" aria-hidden="true">L</span>
+        <span class="brand-text"><strong>Lazatto Chicken</strong><small>Operasional closing</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <button class="nav-button active" data-view="dashboard" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span class="nav-label">Dashboard</span></button>
+        <button class="nav-button" data-view="closing" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="M9 12l2 2 4-4"/></svg><span class="nav-label">Closing</span></button>
+        <button class="nav-button" data-view="online" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span class="nav-label">Pesanan Online</span></button>
+        <button class="nav-button" data-view="menus" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h9"/></svg><span class="nav-label">Menu</span></button>
+        <button class="nav-button" data-view="history" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="nav-label">Riwayat</span></button>
+      </nav>
+      <div class="sidebar-foot">
+        <div id="session-bar" class="session-bar" hidden>
+          <p class="session-info"><strong id="session-outlet"></strong><span id="session-outlet-name"></span><span class="session-user"><span id="session-user"></span></span></p>
+          <button id="logout-button" class="session-logout" type="button">Keluar</button>
+        </div>
+        <div id="health-status" class="connection" role="status" aria-live="polite">
+          <span class="connection-dot"></span><span>Mengecek server…</span>
+        </div>
+      </div>
+    </aside>
+
+    <main id="login-screen" class="login-shell" hidden>
+      <section class="panel login-panel" aria-labelledby="login-title">
+        <span class="brand-mark login-mark" aria-hidden="true">L</span>
+        <h1 id="login-title">Login Lazatto</h1>
+        <p class="muted">
+          Gunakan akun POS Anda untuk masuk ke applikasi.
+        </p>
+        <form id="login-form" novalidate>
+          <div class="field-column">
+            <label class="field-label" for="login-username">Username</label>
+            <input id="login-username" class="control" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+          </div>
+          <div class="field-column">
+            <label class="field-label" for="login-password">Password</label>
+            <div class="password-wrap">
+              <input id="login-password" class="control" name="password" type="password" autocomplete="current-password" required>
+              <button id="toggle-password" class="password-toggle" type="button" aria-pressed="false" aria-controls="login-password">Tampilkan</button>
+            </div>
+          </div>
+          <div id="outlet-choice-field" class="field-column" hidden>
+            <label class="field-label" for="login-outlet-choice">Pilih outlet</label>
+            <select id="login-outlet-choice" class="control"></select>
+          </div>
+          <div id="outlet-manual-field" class="field-column" hidden>
+            <label class="field-label" for="login-outlet">Kode outlet</label>
+            <input id="login-outlet" class="control outlet-input" name="outletCode" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Contoh: OT-CCK30247">
+          </div>
+          <p id="login-message" class="message" role="alert" aria-live="polite"></p>
+          <button id="login-submit" class="button primary login-submit" type="submit">Masuk</button>
+        </form>
+      </section>
+    </main>
+
+    <main id="app-shell" class="app-shell" hidden>
+      <section id="view-dashboard" class="view active" aria-labelledby="dashboard-title">
+        <div class="page-heading">
+          <p class="eyebrow">RINGKASAN SHIFT</p>
+          <h1 id="dashboard-title">Dashboard</h1>
+          <p class="muted">Pilih tanggal dan shift untuk memuat data penjualan serta stok.</p>
+        </div>
+
+        <section class="panel selector-panel" aria-label="Pilih tanggal dan shift">
+          <div class="field-column">
+            <label class="field-label" for="operational-date">Tanggal operasional</label>
+            <input id="operational-date" class="control" type="date" required>
+          </div>
+          <div class="field-column">
+            <label class="field-label" for="shift-select">Shift</label>
+            <select id="shift-select" class="control">
+              <option value="1">Shift 1</option>
+              <option value="2">Shift 2</option>
+              <option value="3">Shift 3</option>
+              <option value="ALL">Semua Shift (1+2+3)</option>
+            </select>
+          </div>
+          <div class="button-row">
+            <button id="load-initial" class="button primary" type="button">Muat data shift</button>
+            <button id="refresh-sales" class="button secondary" type="button" disabled>Ambil POS terbaru</button>
+          </div>
+          <p id="dashboard-message" class="message" role="status" aria-live="polite"></p>
+        </section>
+
+        <section id="initial-warnings" class="notice warning" role="status" hidden></section>
+
+        <div class="dashboard-grid">
+          <section class="panel summary-panel">
+            <div class="panel-heading"><div><p class="eyebrow">PENJUALAN POS</p><h2>Ringkasan penjualan</h2></div><span id="sales-source" class="tag neutral">Belum dimuat</span></div>
+            <div id="sales-summary" class="empty-state">Muat data shift untuk melihat penjualan.</div>
+            <button id="print-pos" class="button secondary print-button" type="button" disabled>Cetak Laporan POS</button>
+          </section>
+          <section class="panel summary-panel">
+            <div class="panel-heading"><div><p class="eyebrow">PEMETAAN MENU</p><h2>Identifikasi menu</h2></div><span id="identification-status" class="tag neutral">Belum dimuat</span></div>
+            <div id="identification-summary" class="empty-state">Status identifikasi akan muncul setelah data dimuat.</div>
+          </section>
+        </div>
+
+        <section id="unmapped-panel" class="notice warning" hidden>
+          <strong>Menu belum teridentifikasi</strong>
+          <p>Petakan setiap menu di sini. Kalkulasi dan penyimpanan closing tersedia setelah semua menu teridentifikasi.</p>
+          <div id="unmapped-list" class="mapping-list"></div>
+        </section>
+
+        <section class="panel next-panel">
+          <div><p class="eyebrow">LANGKAH BERIKUTNYA</p><h2>Siapkan closing</h2><p class="muted">Angka bisa diperiksa dan dihitung ulang sebelum disimpan.</p></div>
+          <button id="start-closing" class="button primary" type="button" disabled>Buka form closing</button>
+        </section>
+      </section>
+
+      <section id="view-closing" class="view" aria-labelledby="closing-title" hidden>
+        <div class="page-heading">
+          <p class="eyebrow">INPUT & REKONSILIASI</p>
+          <h1 id="closing-title">Form closing</h1>
+          <p id="closing-context" class="muted">Pilih tanggal dan shift dari Dashboard.</p>
+        </div>
+        <div id="closing-warning" class="notice warning" hidden></div>
+        <form id="closing-form" novalidate>
+          <section class="panel form-section">
+            <div class="section-heading"><span class="section-number">01</span><div><h2>Produksi ayam</h2><p>Ayam utuh memakai satuan kantong. Bongkaran dalam kantong, tambahan goreng dalam pcs.</p></div></div>
+            <label class="field-label" for="whole-bags">Kantong ayam utuh digoreng</label>
+            <input class="control number-control" id="whole-bags" name="production.wholeBags" type="number" min="0" step="1" inputmode="numeric" placeholder="Contoh: 6" required>
+            <section class="optional-group" id="dismantled-group">
+              <div class="optional-head">
+                <div class="optional-title-line"><h3>Bongkaran</h3><span id="dismantled-indicator" class="use-indicator" hidden>Ada nilai</span></div>
+                <button id="dismantled-toggle" class="disclosure-button" type="button" aria-expanded="false" aria-controls="dismantled-panel">Tambah bongkaran</button>
+              </div>
+              <div id="dismantled-panel" class="optional-content" hidden>
+                <div class="group-label"><span>Jumlah per kelompok</span><strong>kantong</strong></div>
+                <div id="dismantled-fields" class="input-grid"></div>
+              </div>
+            </section>
+            <section class="optional-group" id="extra-group">
+              <div class="optional-head">
+                <div class="optional-title-line"><h3>Goreng tambahan</h3><span id="extra-indicator" class="use-indicator" hidden>Ada nilai</span></div>
+                <button id="extra-toggle" class="disclosure-button" type="button" aria-expanded="false" aria-controls="extra-panel">Tambah goreng tambahan</button>
+              </div>
+              <div id="extra-panel" class="optional-content" hidden>
+                <div class="group-label"><span>Jumlah per kelompok</span><strong>pcs</strong></div>
+                <div id="extra-fields" class="input-grid"></div>
+              </div>
+            </section>
+          </section>
+
+          <section class="panel form-section">
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <h2>Stok awal</h2>
+                    <p>Sisa ayam matang yang tersedia di awal shift.</p>
+                </div>
+            </div>
+            <div id="opening-fields" class="input-grid"></div>
+          </section>
+
+          <section class="panel form-section">
+            <div class="section-heading">
+                <span class="section-number">03</span><div><h2>Stok akhir</h2><p>Sisa ayam matang saat shift ditutup.</p></div></div>
+            <div id="final-fields" class="input-grid"></div>
+          </section>
+
+          <p id="form-message" class="message" role="alert" aria-live="polite"></p>
+          <div class="form-actions">
+            <button id="calculate-button" class="button primary" type="submit" disabled>Hitung closing</button>
+            <button id="save-button" class="button success" type="button" hidden disabled>Konfirmasi dan simpan</button>
+          </div>
+        </form>
+
+        <section id="result-section" class="result-section" aria-live="polite" hidden>
+          <div class="result-heading"><div><p class="eyebrow">HASIL KALKULASI</p><h2>Rekonsiliasi closing</h2></div><span id="result-freshness" class="tag neutral"></span></div>
+          <p id="result-overall" class="result-overall" role="status"></p>
+          <div id="result-cards" class="result-list"></div>
+          <div id="result-total" class="total-card"></div>
+          <section id="result-warnings" class="notice warning" role="status" hidden></section>
+          <button id="print-result" class="button secondary print-button" type="button">Cetak Hasil Closing</button>
+          <p class="muted small-note">Ubah input lalu hitung kembali jika ada angka yang perlu dikoreksi. History baru dibuat setelah konfirmasi simpan.</p>
+        </section>
+        <div id="save-message" class="notice success-notice" role="status" aria-live="polite" hidden></div>
+      </section>
+
+      <section id="view-online" class="view" aria-labelledby="online-title" hidden>
+        <div class="page-heading">
+          <p class="eyebrow">PESANAN ONLINE</p>
+          <h1 id="online-title">Pesanan online per platform</h1>
+          <p class="muted">Menu dan jumlah porsi dari ShopeeFood, GoFood, GrabFood, dan platform online lain sesuai data POS.</p>
+        </div>
+        <section class="panel selector-panel" aria-label="Pilih tanggal dan shift pesanan online">
+          <div class="field-column">
+            <label class="field-label" for="online-date">Tanggal operasional</label>
+            <input id="online-date" class="control" type="date" required>
+          </div>
+          <div class="field-column">
+            <label class="field-label" for="online-shift">Shift</label>
+            <select id="online-shift" class="control">
+              <option value="1">Shift 1</option>
+              <option value="2">Shift 2</option>
+              <option value="3">Shift 3</option>
+              <option value="ALL" selected>Semua Shift</option>
+            </select>
+          </div>
+          <div class="button-row">
+            <button id="online-load" class="button primary" type="button">Tampilkan</button>
+            <button id="online-refresh" class="button secondary" type="button">Ambil POS terbaru</button>
+          </div>
+          <p id="online-message" class="message" role="status" aria-live="polite"></p>
+        </section>
+        <p id="online-summary" class="online-summary" role="status"></p>
+        <div id="online-list" class="online-grid"></div>
+      </section>
+
+      <section id="view-menus" class="view" aria-labelledby="menus-title" hidden>
+        <div class="page-heading">
+          <p class="eyebrow">IDENTIFIKASI MENU</p>
+          <h1 id="menus-title">Koreksi identifikasi menu</h1>
+          <p class="muted">Ubah status atau komposisi menu yang salah dipetakan. Perubahan berlaku untuk perhitungan berikutnya; riwayat lama tidak berubah.</p>
+        </div>
+        <section class="panel history-filters">
+          <div class="field-column">
+            <label class="field-label" for="menu-search">Cari menu</label>
+            <input id="menu-search" class="control" type="search" placeholder="Nama atau kode" autocomplete="off">
+          </div>
+          <div class="field-column">
+            <label class="field-label" for="menu-filter">Status</label>
+            <select id="menu-filter" class="control"><option value="">Semua status</option><option value="CHICKEN">CHICKEN</option><option value="NON_CHICKEN">NON_CHICKEN</option><option value="EXCLUDED">EXCLUDED</option></select>
+          </div>
+          <button id="reload-menus" class="button secondary" type="button">Muat ulang</button>
+        </section>
+        <p id="menu-summary" class="muted small-note"></p>
+        <p id="menu-message" class="message" role="status" aria-live="polite"></p>
+        <div id="menu-list" class="mapping-list"></div>
+      </section>
+
+      <section id="view-history" class="view" aria-labelledby="history-title" hidden>
+        <div class="page-heading">
+          <p class="eyebrow">CATATAN TERSIMPAN</p>
+          <h1 id="history-title">Riwayat closing</h1>
+          <p class="muted">Data ditampilkan dari history backend.</p>
+        </div>
+        <section class="panel history-filters">
+          <div class="field-column">
+            <label class="field-label" for="history-date">Tanggal (opsional)</label>
+            <input id="history-date" class="control" type="date">
+          </div>
+          <div class="field-column">
+            <label class="field-label" for="history-shift">Shift</label>
+            <select id="history-shift" class="control"><option value="">Semua shift</option><option value="1">Shift 1</option><option value="2">Shift 2</option><option value="3">Shift 3</option><option value="ALL">Semua Shift</option></select>
+          </div>
+          <button id="load-history" class="button secondary" type="button">Muat riwayat</button>
+        </section>
+        <p id="history-message" class="message" role="status" aria-live="polite"></p>
+        <div id="history-list" class="history-list"><div class="empty-state">Tekan “Muat riwayat” untuk melihat catatan.</div></div>
+      </section>
+    </main>
+    <footer class="footer-note">
+        Lazatto Chicken · Aplikasi operasional internal • 
+        Created By Lutfi Aulia Sidik
+    </footer>
+    <div id="print-preview" class="preview-overlay" role="dialog" aria-modal="true" aria-labelledby="preview-title" hidden>
+      <div class="preview-box">
+        <div class="preview-head"><h2 id="preview-title">Pratinjau cetak</h2><button id="preview-close" class="button secondary" type="button">Tutup</button></div>
+        <div id="preview-paper" class="preview-paper"></div>
+        <div class="preview-actions">
+          <button id="preview-print-thermal" class="button primary" type="button">Cetak struk 58 mm</button>
+          <button id="preview-print-a4" class="button secondary" type="button">Cetak A4</button>
+        </div>
+        <p class="muted small-note">Pilih printer atau “Simpan sebagai PDF” di dialog cetak browser. Untuk struk, atur ukuran kertas 58 mm bila printer menyediakannya.</p>
+      </div>
+    </div>
+    <div id="print-root" class="print-root" aria-hidden="true"></div>
+  </body>
+</html>

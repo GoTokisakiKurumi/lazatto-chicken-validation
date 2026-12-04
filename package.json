@@ -1,0 +1,19 @@
+{
+  "name": "lazatto-chicken-closing",
+  "version": "1.0.0",
+  "description": "Aplikasi website operasional closing ayam per shift berbasis POS Lazatto",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "start:server": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0"
+  }
+}
