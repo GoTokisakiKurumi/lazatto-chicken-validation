@@ -5,9 +5,7 @@
 
 IMPLEMENTATION_PROGRESS.md
 
-data/history/
-data/sales-snapshots/
-data/closing-input/
+data/outlets
 
 *.log
 .DS_Store
