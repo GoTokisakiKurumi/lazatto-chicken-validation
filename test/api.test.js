@@ -20,7 +20,7 @@ const final = { dadaPahaAtas: 2, pahaBawah: 3, sayap: 1 };
 const input = {
   date, shift: '1', production: {
     wholeBags: 2,
-    dismantledBags: { dadaPahaAtas: 0, pahaBawah: 1, sayap: 0 },
+    dismantledPieces: { dadaPahaAtas: 0, pahaBawah: 1, sayap: 0 },
     extraPieces: { dadaPahaAtas: 1, pahaBawah: 0, sayap: 2 }
   }, opening, final
 };
@@ -244,7 +244,7 @@ test('POST calculate menghitung, bisa diulang, dan tidak membuat history', async
   const second = await request('/api/closings/calculate', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(input) });
   assert.equal(first.status, 200);
   assert.deepEqual(second.body.data.calculation, first.body.data.calculation);
-  assert.deepEqual(first.body.data.calculation.rows.map((row) => row.fried), [11, 2, 6]);
+  assert.deepEqual(first.body.data.calculation.rows.map((row) => row.fried), [11, 3, 6]);
   assert.deepEqual(JSON.parse(await fs.readFile(path.join(outletDir, 'history', 'closing-history.json'), 'utf8')).records, []);
 });
 
@@ -257,14 +257,14 @@ test('POST calculate menolak input kurang dan angka invalid', async () => {
   assert.equal(invalid.body.error.code, 'VALIDATION_ERROR');
 });
 
-test('POST calculate dan save menolak bongkaran melebihi kantong utuh tanpa menyimpan history', async () => {
+test('POST calculate dan save menolak bongkaran melebihi jumlah pcs tersedia tanpa menyimpan history', async () => {
   await resetData({ withSnapshot: true, withHistory: true });
-  const tooMany = { ...input, production: { ...input.production, dismantledBags: { dadaPahaAtas: 3, pahaBawah: 0, sayap: 0 } } };
+  const tooMany = { ...input, production: { ...input.production, dismantledPieces: { dadaPahaAtas: 11, pahaBawah: 0, sayap: 0 } } };
   for (const url of ['/api/closings/calculate', '/api/closings']) {
     const response = await request(url, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(tooMany) });
     assert.equal(response.status, 400, url);
     assert.equal(response.body.error.code, 'VALIDATION_ERROR');
-    assert.match(response.body.error.message, /bongkaran melebihi kantong utuh/i);
+    assert.match(response.body.error.message, /bongkaran melebihi jumlah pcs/i);
   }
   const history = await request('/api/history?limit=10');
   assert.equal(history.body.data.records.length, 0);

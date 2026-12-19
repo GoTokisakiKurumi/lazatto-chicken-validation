@@ -82,8 +82,8 @@ export function buildClosingReceiptHtml({
   const productionBlock = prod ? `
     ${title('PRODUKSI')}
     ${kv('Kantong utuh digoreng', fmt(prod.wholeBags))}
-    <div class="rc-sub">Bongkaran (kantong)</div>
-    ${nonZeroRows(prod.dismantledBags)}
+    <div class="rc-sub">Bongkaran (${prod.dismantledPieces ? 'pcs' : 'kantong'})</div>
+    ${nonZeroRows(prod.dismantledPieces || prod.dismantledBags)}
     <div class="rc-sub">Goreng tambahan (pcs)</div>
     ${nonZeroRows(prod.extraPieces)}
     <div class="rc-sub">Total digoreng (pcs)</div>

@@ -13,7 +13,18 @@ test('pesan error produksi menyebut nama field sebenarnya, bukan template litera
   assert.throws(() => calculateFriedProduction({ wholeBags: -1 }), (error) => error.message === 'wholeBags harus bilangan bulat >= 0.');
   assert.throws(() => calculateFriedProduction({ wholeBags: 1, extraPieces: { dadaPahaAtas: 1.5, pahaBawah: 0, sayap: 0 } }),
     (error) => error.message === 'extraPieces.dadaPahaAtas harus bilangan bulat >= 0.' && !error.message.includes('${'));
-  assert.throws(() => calculateFriedProduction({ wholeBags: 1, dismantledBags: groups(2, 0, 0) }), /Bongkaran Dada\/Paha Atas tidak boleh melebihi/);
+  assert.throws(() => calculateFriedProduction({ wholeBags: 1, dismantledPieces: groups(6, 0, 0) }), /Bongkaran Dada\/Paha Atas tidak boleh melebihi 5 pcs/);
+});
+
+
+test('bongkaran dikurangi per pcs dari komposisi kantong, bukan per kantong', () => {
+  const result = calculateFriedProduction({
+    wholeBags: 1,
+    dismantledPieces: groups(2, 1, 1),
+    extraPieces: groups(1, 0, 2)
+  });
+  assert.deepEqual(result.fried, { dadaPahaAtas: 4, pahaBawah: 1, sayap: 3 });
+  assert.deepEqual(result.dismantledPieces, groups(2, 1, 1));
 });
 
 test('normalizeSales membuang raw, menjaga bentuk, dan menolak data tidak valid', () => {
@@ -38,7 +49,7 @@ test('shift kosong hanya diterima bila salesCount eksplisit 0', () => {
 test('buildClosingRecord menghasilkan 16 kunci berurutan tetap untuk seluruh closing yang disimpan', () => {
   const calculation = calculateClosing({
     opening: groups(10, 5, 4), final: groups(2, 3, 1), pos: groups(0, 0, 0),
-    production: { wholeBags: 2, dismantledBags: groups(0, 0, 0), extraPieces: groups(0, 0, 0) }
+    production: { wholeBags: 2, dismantledPieces: groups(0, 0, 0), extraPieces: groups(0, 0, 0) }
   });
   const now = new Date('2098-01-01T03:00:00.000Z');
   const record = buildClosingRecord({
@@ -68,7 +79,7 @@ test('peringatan: stok akhir melebihi tersedia, stok awal beda dari shift sebelu
   const opening = groups(10, 5, 4);
   const calculation = calculateClosing({
     opening, final: groups(99, 3, 1), pos: groups(0, 0, 0),
-    production: { wholeBags: 1, dismantledBags: groups(0, 0, 0), extraPieces: groups(0, 0, 0) }
+    production: { wholeBags: 1, dismantledPieces: groups(0, 0, 0), extraPieces: groups(0, 0, 0) }
   });
   const now = new Date('2098-01-01T12:00:00.000Z');
   const warnings = collectClosingWarnings({
@@ -80,7 +91,7 @@ test('peringatan: stok akhir melebihi tersedia, stok awal beda dari shift sebelu
   assert.match(warnings[1].message, /Paha Bawah: akhir shift sebelumnya 6, awal sekarang 5/);
 
   const clean = collectClosingWarnings({
-    opening, final: groups(2, 3, 1), calculation: calculateClosing({ opening, final: groups(2, 3, 1), pos: groups(0, 0, 0), production: { wholeBags: 1, dismantledBags: groups(0, 0, 0), extraPieces: groups(0, 0, 0) } }),
+    opening, final: groups(2, 3, 1), calculation: calculateClosing({ opening, final: groups(2, 3, 1), pos: groups(0, 0, 0), production: { wholeBags: 1, dismantledPieces: groups(0, 0, 0), extraPieces: groups(0, 0, 0) } }),
     previousFinal: { date: '2098-01-01', shift: '1', final: opening }, sales: { source: 'API', fetchedAt: '2000-01-01T00:00:00.000Z' }, now
   });
   assert.deepEqual(clean, []);

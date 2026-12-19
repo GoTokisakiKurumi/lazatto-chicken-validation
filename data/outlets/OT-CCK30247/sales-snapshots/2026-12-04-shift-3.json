@@ -2,14 +2,14 @@
   "date": "2026-12-04",
   "shift": "3",
   "outletCode": "OT-CCK30247",
-  "fetchedAt": "2026-12-04T14:07:13.529Z",
-  "totalSales": 1962000,
-  "salesCount": 53,
+  "fetchedAt": "2026-12-04T14:13:09.340Z",
+  "totalSales": 2014000,
+  "salesCount": 55,
   "menus": [
     {
       "menuCode": "MN-BKS01104",
       "menuName": "Ayam Dada",
-      "qty": 24
+      "qty": 27
     },
     {
       "menuCode": "MN-BKS01102",
@@ -120,16 +120,21 @@
       "menuCode": "MN-BKS01506",
       "menuName": "Air Mineral",
       "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01410",
+      "menuName": "Sambal Madura",
+      "qty": 2
     }
   ],
   "channels": {
     "take-away": {
-      "qty": 113,
+      "qty": 118,
       "menus": [
         {
           "menuCode": "MN-BKS01104",
           "menuName": "Ayam Dada",
-          "qty": 24
+          "qty": 27
         },
         {
           "menuCode": "MN-BKS01102",
@@ -210,6 +215,11 @@
           "menuCode": "MN-BKS01506",
           "menuName": "Air Mineral",
           "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01410",
+          "menuName": "Sambal Madura",
+          "qty": 2
         }
       ]
     },

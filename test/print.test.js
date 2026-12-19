@@ -28,7 +28,7 @@ test('laporan POS meng-escape nama menu dan menangani penjualan kosong', () => {
 
 const calc = (opening, final) => calculateClosing({
   opening, final,
-  production: { wholeBags: 3, dismantledBags: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 }, extraPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 } },
+  production: { wholeBags: 3, dismantledPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 }, extraPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 } },
   pos: { dadaPahaAtas: 12, pahaBawah: 2, sayap: 6 }
 });
 

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "shifts": {
+    "2": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 11,
+        "pahaBawah": 3,
+        "sayap": 35
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 32,
+        "pahaBawah": 0,
+        "sayap": 17
+      },
+      "updatedAt": "2026-12-12T18:37:21.797Z"
+    },
+    "3": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 32,
+        "pahaBawah": 0,
+        "sayap": 17
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 11,
+        "pahaBawah": 15,
+        "sayap": 39
+      },
+      "updatedAt": "2026-12-12T18:40:43.156Z"
+    }
+  }
+}

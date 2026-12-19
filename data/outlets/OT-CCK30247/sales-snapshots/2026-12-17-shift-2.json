@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-17",
+  "shift": "2",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-18T17:44:44.136Z",
+  "totalSales": 1721500,
+  "salesCount": 47,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 17
+    },
+    {
+      "menuCode": "MN-BKS01305",
+      "menuName": "Kunyah",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01106",
+      "menuName": "Chicken Extra",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01402",
+      "menuName": "Sambal Prekjo",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01999",
+      "menuName": "Kantong Plastik",
+      "qty": 10
+    },
+    {
+      "menuCode": "MN-BKS01403",
+      "menuName": "Saus Sadazz",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01604",
+      "menuName": "Paket Nasi Dada",
+      "qty": 18
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 13
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01302",
+      "menuName": "Kentang",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01504",
+      "menuName": "Teh Kotak",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 12
+    },
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01401",
+      "menuName": "Sambal Geprek",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01507",
+      "menuName": "Es Teh Manis",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01601",
+      "menuName": "Paket Nasi Sayap",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01506",
+      "menuName": "Air Mineral",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01203",
+      "menuName": "Burger Cheese",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01704",
+      "menuName": "Combo Nasi Dada",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01702",
+      "menuName": "Combo Nasi Paha Bawah",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01204",
+      "menuName": "Burger Double Beef",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01705",
+      "menuName": "Combo Mie Sayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01868",
+      "menuName": "Promo Cuti",
+      "qty": 1
+    }
+  ]
+}

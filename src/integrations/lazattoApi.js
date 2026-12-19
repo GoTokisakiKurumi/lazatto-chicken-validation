@@ -1,4 +1,3 @@
-import { parseChannelBreakdown } from './posChannels.js';
 import { AppError } from '../application/errors.js';
 import { extractOutletCodes, extractOutletName } from './outletFromLogin.js';
 
@@ -173,7 +172,6 @@ export class LazattoApi {
       totalSales: Number(selected.sales_total ?? 0),
       salesCount: Number(selected.sales_count ?? 0),
       menus,
-      channels: parseChannelBreakdown(selected.detail_variant, rawDetails),
       raw: payload
     };
   }

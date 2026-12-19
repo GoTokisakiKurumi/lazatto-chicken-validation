@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "shift": "1",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-18T17:48:23.972Z",
+  "totalSales": 1011500,
+  "salesCount": 50,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 8
+    },
+    {
+      "menuCode": "MN-BKS01604",
+      "menuName": "Paket Nasi Dada",
+      "qty": 17
+    },
+    {
+      "menuCode": "MN-BKS01601",
+      "menuName": "Paket Nasi Sayap",
+      "qty": 8
+    },
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01203",
+      "menuName": "Burger Cheese",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 7
+    },
+    {
+      "menuCode": "MN-BKS01201",
+      "menuName": "Burger Hamer",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 7
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 8
+    },
+    {
+      "menuCode": "MN-BKS01501",
+      "menuName": "Choco Malt",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01602",
+      "menuName": "Paket Nasi Paha Bawah",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01404",
+      "menuName": "Saus Mentai",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01204",
+      "menuName": "Burger Double Beef",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01403",
+      "menuName": "Saus Sadazz",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01502",
+      "menuName": "Orange Good",
+      "qty": 1
+    }
+  ]
+}

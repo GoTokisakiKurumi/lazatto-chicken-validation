@@ -81,12 +81,6 @@ export async function getInitial(date, shift, { refresh = false, ...options } = 
   return apiRequest(`/api/closings/initial?${query}`, options);
 }
 
-export async function getOnlineOrders(date, shift, { refresh = false, ...options } = {}) {
-  const query = new URLSearchParams({ date, shift });
-  if (refresh) query.set('refresh', 'true');
-  return apiRequest(`/api/online-orders?${query}`, options);
-}
-
 export async function saveMenuIdentification(mapping, options) {
   return apiRequest('/api/menu-identifications', { ...options, method: 'POST', body: mapping });
 }

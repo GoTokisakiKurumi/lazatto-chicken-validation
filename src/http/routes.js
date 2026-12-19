@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import { getFilteredHistory, removeHistoryRecord } from '../storage/history.js';
 import { HttpError } from './errors.js';
-import { calculateClosingInput, getInitialClosing, getOnlineOrders, getSales, listMenuIdentifications, saveClosing, saveMenuIdentification, updateMenuIdentification } from './closingService.js';
+import { calculateClosingInput, getInitialClosing, getSales, listMenuIdentifications, saveClosing, saveMenuIdentification, updateMenuIdentification } from './closingService.js';
 import { validateClosingInput, validateDateShift, validateHistoryId, validateHistoryQuery, validateMenuIdentificationInput, validateMenuIdentificationUpdate, validateRefreshQuery } from './validation.js';
 
 const success = (data) => ({ success: true, data });
@@ -14,12 +14,6 @@ export function createApiRouter() {
     const refresh = validateRefreshQuery(req.query.refresh);
     const result = await getSales(date, shift, { apiClient: req.apiClient, refresh });
     res.json(success({ ...result.sales, source: result.source, status: 'AVAILABLE' }));
-  });
-
-  router.get('/online-orders', async (req, res) => {
-    const { date, shift } = validateDateShift(req.query.date, req.query.shift);
-    const refresh = validateRefreshQuery(req.query.refresh);
-    res.json(success(await getOnlineOrders(date, shift, { apiClient: req.apiClient, refresh })));
   });
 
   router.get('/closings/initial', async (req, res) => {

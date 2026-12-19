@@ -18,17 +18,17 @@
       <nav class="main-nav" aria-label="Navigasi utama">
         <button class="nav-button active" data-view="dashboard" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span class="nav-label">Dashboard</span></button>
         <button class="nav-button" data-view="closing" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h6l1 2h3v14H5V6h3z"/><path d="M9 12l2 2 4-4"/></svg><span class="nav-label">Closing</span></button>
-        <button class="nav-button" data-view="online" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg><span class="nav-label">Pesanan Online</span></button>
         <button class="nav-button" data-view="menus" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h14M5 12h14M5 18h9"/></svg><span class="nav-label">Menu</span></button>
         <button class="nav-button" data-view="history" type="button"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="nav-label">Riwayat</span></button>
       </nav>
       <div class="sidebar-foot">
         <div id="session-bar" class="session-bar" hidden>
-          <p class="session-info"><strong id="session-outlet"></strong><span id="session-outlet-name"></span><span class="session-user"><span id="session-user"></span></span></p>
+          <p class="session-info">
+            <strong id="session-outlet-name"></strong>
+            <span class="session-user">
+              <span id="session-user"></span>
+            </span></p>
           <button id="logout-button" class="session-logout" type="button">Keluar</button>
-        </div>
-        <div id="health-status" class="connection" role="status" aria-live="polite">
-          <span class="connection-dot"></span><span>Mengecek server…</span>
         </div>
       </div>
     </aside>
@@ -85,7 +85,7 @@
               <option value="1">Shift 1</option>
               <option value="2">Shift 2</option>
               <option value="3">Shift 3</option>
-              <option value="ALL">Semua Shift (1+2+3)</option>
+              <option value="ALL">Semua Shift</option>
             </select>
           </div>
           <div class="button-row">
@@ -130,7 +130,7 @@
         <div id="closing-warning" class="notice warning" hidden></div>
         <form id="closing-form" novalidate>
           <section class="panel form-section">
-            <div class="section-heading"><span class="section-number">01</span><div><h2>Produksi ayam</h2><p>Ayam utuh memakai satuan kantong. Bongkaran dalam kantong, tambahan goreng dalam pcs.</p></div></div>
+            <div class="section-heading"><span class="section-number">01</span><div><h2>Produksi ayam</h2><p>Ayam utuh memakai satuan kantong. Bongkaran dan tambahan goreng menggunakan satuan pcs.</p></div></div>
             <label class="field-label" for="whole-bags">Kantong ayam utuh digoreng</label>
             <input class="control number-control" id="whole-bags" name="production.wholeBags" type="number" min="0" step="1" inputmode="numeric" placeholder="Contoh: 6" required>
             <section class="optional-group" id="dismantled-group">
@@ -139,7 +139,7 @@
                 <button id="dismantled-toggle" class="disclosure-button" type="button" aria-expanded="false" aria-controls="dismantled-panel">Tambah bongkaran</button>
               </div>
               <div id="dismantled-panel" class="optional-content" hidden>
-                <div class="group-label"><span>Jumlah per kelompok</span><strong>kantong</strong></div>
+                <div class="group-label"><span>Jumlah per kelompok</span><strong>pcs</strong></div>
                 <div id="dismantled-fields" class="input-grid"></div>
               </div>
             </section>
@@ -160,7 +160,7 @@
                 <span class="section-number">02</span>
                 <div>
                     <h2>Stok awal</h2>
-                    <p>Sisa ayam matang yang tersedia di awal shift.</p>
+                    <p id="closing-sisa-matang-awal">Sisa ayam matang shift sebelumnya.</p>
                 </div>
             </div>
             <div id="opening-fields" class="input-grid"></div>
@@ -168,7 +168,12 @@
 
           <section class="panel form-section">
             <div class="section-heading">
-                <span class="section-number">03</span><div><h2>Stok akhir</h2><p>Sisa ayam matang saat shift ditutup.</p></div></div>
+                <span class="section-number">03</span>
+              <div>
+                <h2>Stok akhir</h2>
+                <p id="closing-sisa-matang-akhir">Sisa ayam matang shift ini.</p>
+              </div>
+            </div>
             <div id="final-fields" class="input-grid"></div>
           </section>
 
@@ -191,37 +196,17 @@
         <div id="save-message" class="notice success-notice" role="status" aria-live="polite" hidden></div>
       </section>
 
-      <section id="view-online" class="view" aria-labelledby="online-title" hidden>
-        <div class="page-heading">
-          <p class="eyebrow">PESANAN ONLINE</p>
-          <h1 id="online-title">Pesanan online per platform</h1>
-          <p class="muted">Menu dan jumlah porsi dari ShopeeFood, GoFood, GrabFood, dan platform online lain sesuai data POS.</p>
-        </div>
-        <section class="panel selector-panel" aria-label="Pilih tanggal dan shift pesanan online">
-          <div class="field-column">
-            <label class="field-label" for="online-date">Tanggal operasional</label>
-            <input id="online-date" class="control" type="date" required>
-          </div>
-          <div class="field-column">
-            <label class="field-label" for="online-shift">Shift</label>
-            <select id="online-shift" class="control">
-              <option value="1">Shift 1</option>
-              <option value="2">Shift 2</option>
-              <option value="3">Shift 3</option>
-              <option value="ALL" selected>Semua Shift</option>
-            </select>
-          </div>
-          <div class="button-row">
-            <button id="online-load" class="button primary" type="button">Tampilkan</button>
-            <button id="online-refresh" class="button secondary" type="button">Ambil POS terbaru</button>
-          </div>
-          <p id="online-message" class="message" role="status" aria-live="polite"></p>
-        </section>
-        <p id="online-summary" class="online-summary" role="status"></p>
-        <div id="online-list" class="online-grid"></div>
-      </section>
-
       <section id="view-menus" class="view" aria-labelledby="menus-title" hidden>
+        <aside id="menu-critical-notice" class="menu-critical-notice" aria-labelledby="menu-critical-notice-title" hidden>
+          <button id="dismiss-menu-critical-notice" class="menu-notice-close" type="button" aria-label="Tutup peringatan">×</button>
+          <div class="menu-notice-icon" aria-hidden="true">!</div>
+          <div class="menu-notice-copy">
+            <p class="menu-notice-kicker">PERHATIAN · BACA SEBELUM MENGUBAH DATA</p>
+            <h2 id="menu-critical-notice-title">Halaman Menu adalah jantung perhitungan stok</h2>
+            <p>Data menu, status identifikasi, dan komposisi yang tersimpan dapat memengaruhi hasil perhitungan stok serta closing berikutnya. Kesalahan saat menambahkan atau mengubah data bisa membuat hasil perhitungan tidak akurat.</p>
+            <p><strong>Pastikan setiap perubahan benar-benar diperlukan.</strong> Periksa nama dan kode menu, status identifikasi, serta komposisinya sebelum menyimpan. Jangan mengubah data yang sudah ada jika belum memahami dampaknya.</p>
+          </div>
+        </aside>
         <div class="page-heading">
           <p class="eyebrow">IDENTIFIKASI MENU</p>
           <h1 id="menus-title">Koreksi identifikasi menu</h1>
@@ -256,7 +241,11 @@
           </div>
           <div class="field-column">
             <label class="field-label" for="history-shift">Shift</label>
-            <select id="history-shift" class="control"><option value="">Semua shift</option><option value="1">Shift 1</option><option value="2">Shift 2</option><option value="3">Shift 3</option><option value="ALL">Semua Shift</option></select>
+            <select id="history-shift" class="control">
+              <option value="1">Shift 1</option>
+              <option value="2">Shift 2</option>
+              <option value="3">Shift 3</option>
+              <option value="ALL">Semua Shift</option></select>
           </div>
           <button id="load-history" class="button secondary" type="button">Muat riwayat</button>
         </section>
@@ -264,9 +253,29 @@
         <div id="history-list" class="history-list"><div class="empty-state">Tekan “Muat riwayat” untuk melihat catatan.</div></div>
       </section>
     </main>
+    <aside id="post-login-notices" class="post-login-notices" aria-label="Informasi setelah login" hidden>
+      <section class="post-login-card instagram-notice" aria-labelledby="instagram-notice-title">
+        <button class="notice-close" type="button" data-dismiss-notice="instagram" aria-label="Tutup promosi Instagram">×</button>
+        <div class="notice-icon instagram-icon" aria-hidden="true">◎</div>
+        <div class="post-login-copy">
+          <p class="notice-kicker">KENAL LEBIH DEKAT</p>
+          <h2 id="instagram-notice-title">Ikuti Instagram Creator</h2>
+          <p>Temukan aktivitas, proses belajar, dan project yang sedang saya bangun.</p>
+          <a class="instagram-link" href="https://www.instagram.com/lutfi_aulia_sidik/" target="_blank" rel="noopener noreferrer">@lutfi_aulia_sidik <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="post-login-card verification-notice" aria-labelledby="verification-notice-title">
+        <button class="notice-close" type="button" data-dismiss-notice="verification" aria-label="Tutup pengingat verifikasi">×</button>
+        <div class="notice-icon warning-icon" aria-hidden="true">!</div>
+        <div class="post-login-copy">
+          <p class="notice-kicker">PENTING · MOHON DIBACA</p>
+          <h2 id="verification-notice-title">Tetap lakukan pengecekan manual</h2>
+          <p>Aplikasi ini merupakan alat bantu perhitungan, bukan pengganti pemeriksaan. Pastikan stok fisik, input produksi/bongkaran, dan hasil closing sudah dicocokkan secara manual. Ketepatan hasil bergantung pada kebenaran data yang dimasukkan.</p>
+        </div>
+      </section>
+    </aside>
     <footer class="footer-note">
-        Lazatto Chicken · Aplikasi operasional internal • 
-        Created By Lutfi Aulia Sidik
+        Website Validation Chicken • Created By Lutfi Aulia Sidik
     </footer>
     <div id="print-preview" class="preview-overlay" role="dialog" aria-modal="true" aria-labelledby="preview-title" hidden>
       <div class="preview-box">

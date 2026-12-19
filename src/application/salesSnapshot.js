@@ -17,7 +17,6 @@ export function normalizeSales(sales, date, shift) {
     }
     return { menuCode: menu.menuCode, menuName: String(menu.menuName || 'Nama menu tidak tersedia'), qty: menu.qty };
   });
-  const channels = sanitizeChannels(sales.channels);
   return {
     date,
     shift: String(shift),
@@ -25,24 +24,6 @@ export function normalizeSales(sales, date, shift) {
     fetchedAt: typeof sales.fetchedAt === 'string' ? sales.fetchedAt : null,
     totalSales: Number.isFinite(Number(sales.totalSales)) ? Number(sales.totalSales) : null,
     salesCount: Number.isFinite(salesCount) ? salesCount : null,
-    menus,
-    ...(channels ? { channels } : {})
+    menus
   };
-}
-
-// Rincian kanal bersifat tambahan: bentuk yang tidak valid dibuang, bukan menolak snapshot.
-function sanitizeChannels(channels) {
-  if (!channels || typeof channels !== 'object' || Array.isArray(channels)) return null;
-  const result = {};
-  for (const [code, entry] of Object.entries(channels)) {
-    if (!entry || !Array.isArray(entry.menus)) return null;
-    const menus = [];
-    for (const menu of entry.menus) {
-      if (!menu || typeof menu.menuCode !== 'string' || !menu.menuCode.trim() ||
-          typeof menu.qty !== 'number' || !Number.isFinite(menu.qty) || menu.qty < 0) return null;
-      menus.push({ menuCode: menu.menuCode, menuName: String(menu.menuName || 'Nama menu tidak tersedia'), qty: menu.qty });
-    }
-    result[code] = { qty: menus.reduce((t, m) => t + m.qty, 0), menus };
-  }
-  return Object.keys(result).length ? result : null;
 }

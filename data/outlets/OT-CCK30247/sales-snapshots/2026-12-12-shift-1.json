@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-12",
+  "shift": "1",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-13T09:33:43.921Z",
+  "totalSales": 1917000,
+  "salesCount": 37,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01604",
+      "menuName": "Paket Nasi Dada",
+      "qty": 37
+    },
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 49
+    },
+    {
+      "menuCode": "MN-BKS01601",
+      "menuName": "Paket Nasi Sayap",
+      "qty": 13
+    },
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01507",
+      "menuName": "Es Teh Manis",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01201",
+      "menuName": "Burger Hamer",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01405",
+      "menuName": "Saus Keju",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01602",
+      "menuName": "Paket Nasi Paha Bawah",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01802",
+      "menuName": "Paket Bersayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 13
+    },
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 1
+    }
+  ],
+  "channels": {
+    "take-away": {
+      "qty": 133,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 37
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 49
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 13
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 5
+        },
+        {
+          "menuCode": "MN-BKS01507",
+          "menuName": "Es Teh Manis",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01802",
+          "menuName": "Paket Bersayap",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 13
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 1
+        }
+      ]
+    }
+  }
+}

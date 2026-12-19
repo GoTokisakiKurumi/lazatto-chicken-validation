@@ -65,14 +65,14 @@ test('menutup lalu membuka kelompok mempertahankan input dan payload tetap memba
   assert.equal(disclosure.panel.hidden, true);
   assert.equal(values.sayap, '2');
   disclosure.button.click();
-  const dismantledBags = collectGroupValues(groups, 'dismantled', (_id, group) => Number(values[groups.find((entry) => entry.label === group).key]));
-  assert.deepEqual(dismantledBags, { dadaPahaAtas: 0, pahaBawah: 0, sayap: 2 });
+  const dismantledPieces = collectGroupValues(groups, 'dismantled', (_id, group) => Number(values[groups.find((entry) => entry.label === group).key]));
+  assert.deepEqual(dismantledPieces, { dadaPahaAtas: 0, pahaBawah: 0, sayap: 2 });
   assert.equal(disclosure.panel.hidden, false);
 });
 
 test('nilai tersembunyi tetap memakai kalkulasi produksi business logic lama', () => {
-  const dismantledBags = collectGroupValues(groups, 'dismantled', (_id, group) => group === 'Sayap' ? 1 : 0);
+  const dismantledPieces = collectGroupValues(groups, 'dismantled', (_id, group) => group === 'Sayap' ? 1 : 0);
   const extraPieces = collectGroupValues(groups, 'extra', (_id, group) => group === 'Dada + Paha Atas' ? 2 : 0);
-  const result = calculateFriedProduction({ wholeBags: 3, dismantledBags, extraPieces });
-  assert.deepEqual(result.fried, { dadaPahaAtas: 17, pahaBawah: 6, sayap: 4 });
+  const result = calculateFriedProduction({ wholeBags: 3, dismantledPieces, extraPieces });
+  assert.deepEqual(result.fried, { dadaPahaAtas: 17, pahaBawah: 6, sayap: 5 });
 });

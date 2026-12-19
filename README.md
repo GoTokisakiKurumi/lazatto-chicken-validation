@@ -48,7 +48,7 @@ src/
 2. Pilih tanggal operasional dan shift 1/2/3, tekan **Muat data shift**. Server mengambil summary POS untuk tanggal itu dan memilih rincian shift yang diminta. Data tersimpan sebagai snapshot; **Ambil POS terbaru** mengambil ulang.
 3. Kode menu dicocokkan dengan `identifications.json` milik outlet. Menu baru tampil sebagai `UNMAPPED`; petakan sebagai CHICKEN/NON_CHICKEN/EXCLUDED. Closing tidak bisa dihitung atau disimpan selama masih ada menu UNMAPPED.
 4. Di **Closing**, isi jumlah kantong ayam utuh yang digoreng. Satu kantong menghasilkan 5 Dada/Paha Atas, 2 Paha Bawah, dan 2 Sayap.
-5. Bila ada bagian dari kantong utuh yang tidak ikut digoreng, isi **Bongkaran** per kelompok (tidak boleh melebihi jumlah kantong utuh). Bila ada potongan yang digoreng di luar kantong utuh, isi **Goreng tambahan** dalam pcs.
+5. Bila ada potongan dari kantong utuh yang tidak ikut digoreng, isi **Bongkaran** per kelompok dalam pcs (maksimal sesuai komposisi kantong: Dada/Paha Atas 5 pcs, Paha Bawah 2 pcs, Sayap 2 pcs per kantong). Bila ada potongan yang digoreng di luar kantong utuh, isi **Goreng tambahan** dalam pcs.
 6. Isi stok awal dan stok akhir. Stok awal terisi otomatis dari stok akhir shift sebelumnya.
 7. Tekan **Hitung closing**, periksa hasilnya, lalu **Konfirmasi dan simpan**.
 

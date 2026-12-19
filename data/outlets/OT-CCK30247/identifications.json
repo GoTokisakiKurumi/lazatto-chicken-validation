@@ -616,6 +616,66 @@
         "sayap": 0
       },
       "active": false
+    },
+    {
+      "menuCode": "MN-BKS01410",
+      "menuName": "Sambal Madura",
+      "status": "NON_CHICKEN",
+      "composition": {
+        "dada": 0,
+        "pahaAtas": 0,
+        "pahaBawah": 0,
+        "sayap": 0
+      },
+      "active": false
+    },
+    {
+      "menuCode": "MN-BKS01206",
+      "menuName": "Burger Chicken Reguler",
+      "status": "NON_CHICKEN",
+      "composition": {
+        "dada": 0,
+        "pahaAtas": 0,
+        "pahaBawah": 0,
+        "sayap": 0
+      },
+      "active": false
+    },
+    {
+      "menuCode": "MN-BKS01207",
+      "menuName": "Burger Chicken Cheese",
+      "status": "NON_CHICKEN",
+      "composition": {
+        "dada": 0,
+        "pahaAtas": 0,
+        "pahaBawah": 0,
+        "sayap": 0
+      },
+      "active": false
+    },
+    {
+      "menuCode": "MN-BKS01402",
+      "menuName": "Sambal Prekjo",
+      "status": "NON_CHICKEN",
+      "composition": {
+        "dada": 0,
+        "pahaAtas": 0,
+        "pahaBawah": 0,
+        "sayap": 0
+      },
+      "active": false
+    },
+    {
+      "menuCode": "MN-BKS01836",
+      "menuName": "Rameh",
+      "status": "CHICKEN",
+      "composition": {
+        "dada": 2,
+        "pahaAtas": 0,
+        "pahaBawah": 0,
+        "sayap": 1
+      },
+      "active": true
     }
   ]
 }

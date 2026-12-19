@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-08",
+  "shift": "1",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-07T18:10:32.549Z",
+  "totalSales": 204000,
+  "salesCount": 11,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01205",
+      "menuName": "Burger Premium Cheese",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01602",
+      "menuName": "Paket Nasi Paha Bawah",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01502",
+      "menuName": "Orange Good",
+      "qty": 1
+    }
+  ],
+  "channels": {
+    "take-away": {
+      "qty": 15,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01205",
+          "menuName": "Burger Premium Cheese",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 5
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01502",
+          "menuName": "Orange Good",
+          "qty": 1
+        }
+      ]
+    }
+  }
+}

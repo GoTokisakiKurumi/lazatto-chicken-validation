@@ -27,29 +27,27 @@ function validateGroupValues(values, label) {
  * Menghitung hasil ayam yang digoreng.
  *
  * Rumus per kelompok:
- *   (kantong utuh x komposisi) - (kantong bongkaran x komposisi) + goreng tambahan (pcs)
+ *   (kantong utuh x komposisi) - bongkaran (pcs) + goreng tambahan (pcs)
  */
 export function calculateFriedProduction({
   wholeBags,
-  dismantledBags = zeroGroups(),
+  dismantledPieces = zeroGroups(),
   extraPieces = zeroGroups()
 }) {
   validateNonNegativeInteger(wholeBags, 'wholeBags');
-  const dismantled = validateGroupValues(dismantledBags, 'dismantledBags');
+  const dismantled = validateGroupValues(dismantledPieces, 'dismantledPieces');
   const extra = validateGroupValues(extraPieces, 'extraPieces');
 
   const fried = {};
   for (const group of GROUPS) {
-    if (dismantled[group] > wholeBags) {
-      throw new Error(`Bongkaran ${GROUP_LABELS[group]} tidak boleh melebihi jumlah kantong utuh.`);
+    const availableFromWholeBags = wholeBags * PACK_COMPOSITION[group];
+    if (dismantled[group] > availableFromWholeBags) {
+      throw new Error(`Bongkaran ${GROUP_LABELS[group]} tidak boleh melebihi ${availableFromWholeBags} pcs dari kantong utuh.`);
     }
-    fried[group] =
-      (wholeBags * PACK_COMPOSITION[group]) -
-      (dismantled[group] * PACK_COMPOSITION[group]) +
-      extra[group];
+    fried[group] = availableFromWholeBags - dismantled[group] + extra[group];
   }
 
-  return { wholeBags, dismantledBags: dismantled, extraPieces: extra, fried };
+  return { wholeBags, dismantledPieces: dismantled, extraPieces: extra, fried };
 }
 
 export function calculateClosing({ opening, friedPacks, production, final, pos }) {

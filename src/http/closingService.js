@@ -4,7 +4,6 @@ import { toClosingGroups } from '../shared/format.js';
 import { AppError } from '../application/errors.js';
 import { findPreviousFinal } from '../application/carryOver.js';
 import { buildClosingRecord } from '../application/closingRecord.js';
-import { buildOnlineOrders } from '../application/onlineOrders.js';
 import { normalizeSales } from '../application/salesSnapshot.js';
 import { collectClosingWarnings, snapshotAgeWarning } from '../application/warnings.js';
 import { appendHistoryOnce } from '../storage/history.js';
@@ -57,22 +56,6 @@ function sumOrNull(values) {
   return values.every((value) => Number.isFinite(value)) ? values.reduce((total, value) => total + value, 0) : null;
 }
 
-// Kanal gabungan hanya ada bila SEMUA shift punya rincian kanal; sebagian = tidak tersedia.
-function combineChannels(parts) {
-  if (!parts.every(({ sales }) => sales.channels)) return null;
-  const merged = {};
-  for (const { sales } of parts) {
-    for (const [code, entry] of Object.entries(sales.channels)) {
-      const target = (merged[code] ??= { qty: 0, menus: [] });
-      for (const menu of entry.menus) {
-        const existing = target.menus.find((m) => m.menuCode === menu.menuCode);
-        if (existing) existing.qty += menu.qty; else target.menus.push({ ...menu });
-      }
-    }
-  }
-  return merged;
-}
-
 // Penjualan gabungan shift 1+2+3: qty tiap menu dijumlahkan; data tetap datang dari tiga
 // sumber shift. Waktu ambil memakai yang TERLAMA agar peringatan snapshot lama tetap jujur.
 function combineSales(date, parts) {
@@ -93,8 +76,7 @@ function combineSales(date, parts) {
     fetchedAt,
     totalSales: sumOrNull(parts.map(({ sales }) => sales.totalSales)),
     salesCount: sumOrNull(parts.map(({ sales }) => sales.salesCount)),
-    menus: [...byCode.values()],
-    channels: combineChannels(parts)
+    menus: [...byCode.values()]
   }, date, 'ALL');
   return {
     ...combined,
@@ -131,15 +113,6 @@ export async function getSales(date, shift, { apiClient, refresh = false } = {})
   const sales = validateSales(fetched, date, shift);
   await saveSalesSnapshot(date, shift, sales);
   return { sales, source: 'API' };
-}
-
-// Pesanan online satu shift atau Semua Shift (all-or-nothing lewat getSales).
-// Snapshot lama tanpa rincian kanal -> available:false agar UI mengajak ambil POS terbaru.
-export async function getOnlineOrders(date, shift, options) {
-  const { sales, source } = await getSales(date, shift, options);
-  const base = { date, shift: String(shift), source, fetchedAt: sales.fetchedAt };
-  if (!sales.channels) return { ...base, available: false, totalQty: 0, platforms: [] };
-  return { ...base, available: true, ...buildOnlineOrders([sales.channels]) };
 }
 
 async function getIdentificationContext(sales) {

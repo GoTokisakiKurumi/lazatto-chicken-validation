@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-13",
+  "shift": "3",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-14T06:42:05.594Z",
+  "totalSales": 2909500,
+  "salesCount": 101,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 13
+    },
+    {
+      "menuCode": "MN-BKS01703",
+      "menuName": "Combo Nasi Paha Atas",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01705",
+      "menuName": "Combo Mie Sayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01999",
+      "menuName": "Kantong Plastik",
+      "qty": 11
+    },
+    {
+      "menuCode": "MN-BKS01302",
+      "menuName": "Kentang",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01305",
+      "menuName": "Kunyah",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01604",
+      "menuName": "Paket Nasi Dada",
+      "qty": 15
+    },
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 36
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 18
+    },
+    {
+      "menuCode": "MN-BKS01706",
+      "menuName": "Combo Mie Paha Bawah",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 21
+    },
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 26
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 16
+    },
+    {
+      "menuCode": "MN-BKS01602",
+      "menuName": "Paket Nasi Paha Bawah",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01204",
+      "menuName": "Burger Double Beef",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01508",
+      "menuName": "Lemonade Squash",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01601",
+      "menuName": "Paket Nasi Sayap",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01106",
+      "menuName": "Chicken Extra",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01869",
+      "menuName": "Promo Paket Cuti",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01405",
+      "menuName": "Saus Keju",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01403",
+      "menuName": "Saus Sadazz",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01868",
+      "menuName": "Promo Cuti",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01203",
+      "menuName": "Burger Cheese",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01401",
+      "menuName": "Sambal Geprek",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01605",
+      "menuName": "Paket Mie Sayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01507",
+      "menuName": "Es Teh Manis",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01704",
+      "menuName": "Combo Nasi Dada",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01707",
+      "menuName": "Combo Mie Paha Atas",
+      "qty": 1
+    }
+  ],
+  "channels": {
+    "shopee-food": {
+      "qty": 26,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01705",
+          "menuName": "Combo Mie Sayap",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 8
+        },
+        {
+          "menuCode": "MN-BKS01302",
+          "menuName": "Kentang",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 3
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01106",
+          "menuName": "Chicken Extra",
+          "qty": 3
+        },
+        {
+          "menuCode": "MN-BKS01869",
+          "menuName": "Promo Paket Cuti",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01401",
+          "menuName": "Sambal Geprek",
+          "qty": 1
+        }
+      ]
+    },
+    "take-away": {
+      "qty": 153,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 33
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 12
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 20
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 25
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 16
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 13
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01508",
+          "menuName": "Lemonade Squash",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 13
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01403",
+          "menuName": "Saus Sadazz",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01868",
+          "menuName": "Promo Cuti",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01203",
+          "menuName": "Burger Cheese",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01605",
+          "menuName": "Paket Mie Sayap",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01507",
+          "menuName": "Es Teh Manis",
+          "qty": 1
+        }
+      ]
+    },
+    "go-food": {
+      "qty": 5,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01706",
+          "menuName": "Combo Mie Paha Bawah",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 1
+        }
+      ]
+    },
+    "grab-food": {
+      "qty": 8,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01704",
+          "menuName": "Combo Nasi Dada",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01707",
+          "menuName": "Combo Mie Paha Atas",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01203",
+          "menuName": "Burger Cheese",
+          "qty": 2
+        }
+      ]
+    }
+  }
+}

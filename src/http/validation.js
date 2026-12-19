@@ -1,3 +1,4 @@
+import { PACK_COMPOSITION } from '../business/closing.js';
 import { CUTS, GROUPS, validDate, zeroCuts } from '../shared/format.js';
 import { HttpError } from './errors.js';
 
@@ -53,20 +54,20 @@ export function validateClosingInput(body) {
   }
 
   const wholeBags = validateNonNegativeInteger(production.wholeBags, 'production.wholeBags');
-  const dismantledBags = validateGroups(production.dismantledBags, 'production.dismantledBags');
+  const dismantledPieces = validateGroups(production.dismantledPieces, 'production.dismantledPieces');
   const extraPieces = validateGroups(production.extraPieces, 'production.extraPieces');
-  const tooManyDismantled = GROUPS.filter((group) => dismantledBags[group] > wholeBags);
+  const tooManyDismantled = GROUPS.filter((group) => dismantledPieces[group] > wholeBags * PACK_COMPOSITION[group]);
   if (tooManyDismantled.length) {
-    invalid('Jumlah bongkaran melebihi kantong utuh.', tooManyDismantled.map((group) => ({
-      field: `production.dismantledBags.${group}`,
-      message: `Maksimal ${wholeBags} kantong.`
+    invalid('Jumlah bongkaran melebihi jumlah pcs dari kantong utuh.', tooManyDismantled.map((group) => ({
+      field: `production.dismantledPieces.${group}`,
+      message: `Maksimal ${wholeBags * PACK_COMPOSITION[group]} pcs.`
     })));
   }
 
   return {
     date,
     shift,
-    production: { wholeBags, dismantledBags, extraPieces },
+    production: { wholeBags, dismantledPieces, extraPieces },
     opening: validateGroups(body.opening, 'opening'),
     final: validateGroups(body.final, 'final')
   };

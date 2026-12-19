@@ -73,7 +73,7 @@ after(async () => {
 // Produksi 3 kantong utuh = dada 15, paha bawah 6, sayap 6.
 const input = (overrides = {}) => ({
   date, shift: 'ALL',
-  production: { wholeBags: 3, dismantledBags: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 }, extraPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 } },
+  production: { wholeBags: 3, dismantledPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 }, extraPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 } },
   opening: { dadaPahaAtas: 2, pahaBawah: 0, sayap: 0 },
   final: { dadaPahaAtas: 3, pahaBawah: 4, sayap: 2 },
   ...overrides
@@ -94,7 +94,7 @@ test('Semua Shift menjumlahkan penjualan shift 1+2+3 dari tiga sumber POS', asyn
   assert.equal(sales.source, 'API');
 });
 
-test('Semua Shift memakai rumus kalkulator lama dan menilai selisih per potongan', async () => {
+test('Semua Shift memakai rumus kalkulator dan menilai selisih per potongan', async () => {
   await reset();
   const response = await call('/api/closings/calculate', { body: input() });
   assert.equal(response.status, 200);

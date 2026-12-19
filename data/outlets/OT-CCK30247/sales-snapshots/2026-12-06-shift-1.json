@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-06",
+  "shift": "1",
+  "outletCode": "OT-CCK30247",
+  "fetchedAt": "2026-12-07T18:09:55.523Z",
+  "totalSales": 1400000,
+  "salesCount": 63,
+  "menus": [
+    {
+      "menuCode": "MN-BKS01404",
+      "menuName": "Saus Mentai",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01506",
+      "menuName": "Air Mineral",
+      "qty": 4
+    },
+    {
+      "menuCode": "MN-BKS01601",
+      "menuName": "Paket Nasi Sayap",
+      "qty": 5
+    },
+    {
+      "menuCode": "MN-BKS01602",
+      "menuName": "Paket Nasi Paha Bawah",
+      "qty": 14
+    },
+    {
+      "menuCode": "MN-BKS01103",
+      "menuName": "Ayam Paha Atas",
+      "qty": 10
+    },
+    {
+      "menuCode": "MN-BKS01104",
+      "menuName": "Ayam Dada",
+      "qty": 15
+    },
+    {
+      "menuCode": "MN-BKS01305",
+      "menuName": "Kunyah",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01405",
+      "menuName": "Saus Keju",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01102",
+      "menuName": "Ayam Paha Bawah",
+      "qty": 11
+    },
+    {
+      "menuCode": "MN-BKS01202",
+      "menuName": "Burger Reguler",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01604",
+      "menuName": "Paket Nasi Dada",
+      "qty": 11
+    },
+    {
+      "menuCode": "MN-BKS01204",
+      "menuName": "Burger Double Beef",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01302",
+      "menuName": "Kentang",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01502",
+      "menuName": "Orange Good",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01603",
+      "menuName": "Paket Nasi Paha Atas",
+      "qty": 7
+    },
+    {
+      "menuCode": "MN-BKS01301",
+      "menuName": "Nasi",
+      "qty": 3
+    },
+    {
+      "menuCode": "MN-BKS01605",
+      "menuName": "Paket Mie Sayap",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01999",
+      "menuName": "Kantong Plastik",
+      "qty": 2
+    },
+    {
+      "menuCode": "MN-BKS01201",
+      "menuName": "Burger Hamer",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01101",
+      "menuName": "Ayam Sayap",
+      "qty": 7
+    },
+    {
+      "menuCode": "MN-BKS01703",
+      "menuName": "Combo Nasi Paha Atas",
+      "qty": 1
+    },
+    {
+      "menuCode": "MN-BKS01504",
+      "menuName": "Teh Kotak",
+      "qty": 3
+    }
+  ],
+  "channels": {
+    "take-away": {
+      "qty": 94,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01404",
+          "menuName": "Saus Mentai",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01506",
+          "menuName": "Air Mineral",
+          "qty": 4
+        },
+        {
+          "menuCode": "MN-BKS01601",
+          "menuName": "Paket Nasi Sayap",
+          "qty": 5
+        },
+        {
+          "menuCode": "MN-BKS01602",
+          "menuName": "Paket Nasi Paha Bawah",
+          "qty": 14
+        },
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 8
+        },
+        {
+          "menuCode": "MN-BKS01104",
+          "menuName": "Ayam Dada",
+          "qty": 15
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01405",
+          "menuName": "Saus Keju",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01102",
+          "menuName": "Ayam Paha Bawah",
+          "qty": 11
+        },
+        {
+          "menuCode": "MN-BKS01202",
+          "menuName": "Burger Reguler",
+          "qty": 3
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 10
+        },
+        {
+          "menuCode": "MN-BKS01301",
+          "menuName": "Nasi",
+          "qty": 3
+        },
+        {
+          "menuCode": "MN-BKS01201",
+          "menuName": "Burger Hamer",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01101",
+          "menuName": "Ayam Sayap",
+          "qty": 7
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01703",
+          "menuName": "Combo Nasi Paha Atas",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 6
+        }
+      ]
+    },
+    "grab-food": {
+      "qty": 6,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01103",
+          "menuName": "Ayam Paha Atas",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01302",
+          "menuName": "Kentang",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01502",
+          "menuName": "Orange Good",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01603",
+          "menuName": "Paket Nasi Paha Atas",
+          "qty": 1
+        }
+      ]
+    },
+    "shopee-food": {
+      "qty": 8,
+      "menus": [
+        {
+          "menuCode": "MN-BKS01204",
+          "menuName": "Burger Double Beef",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01305",
+          "menuName": "Kunyah",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01605",
+          "menuName": "Paket Mie Sayap",
+          "qty": 1
+        },
+        {
+          "menuCode": "MN-BKS01999",
+          "menuName": "Kantong Plastik",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01504",
+          "menuName": "Teh Kotak",
+          "qty": 2
+        },
+        {
+          "menuCode": "MN-BKS01604",
+          "menuName": "Paket Nasi Dada",
+          "qty": 1
+        }
+      ]
+    }
+  }
+}

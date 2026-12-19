@@ -2,6 +2,7 @@
 import dotenv from 'dotenv';
 import express from 'express';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -16,7 +17,23 @@ const [{ LazattoApi }, { createApiRouter }, { errorHandler, notFoundHandler }, {
   import('./src/http/sessions.js'),
   import('./src/storage/migrateLegacy.js')
 ]);
-const HOST = process.env.HOST || 'localhost';
+
+
+// Dapatkan ip address perangkat
+function getLocalIP() {
+  const interfaces = os.networkInterfaces();
+  for (const name of Object.keys(interfaces)) {
+    for (const network of interfaces[name] || []) {
+      if (network.family === 'IPv4' && !network.internal) {
+          return network.address;
+      }
+    }
+  }
+
+  return null;
+}
+
+const HOST = process.env.HOST || getLocalIP();
 const PORT = Number(process.env.PORT || 3000);
 
 if (!Number.isInteger(PORT) || PORT < 1 || PORT > 65535) {

@@ -12,7 +12,7 @@ const deepFreeze = (value) => {
 };
 const text = (html) => html.replace(/<[^>]+>/g, '|').replace(/\|+/g, '|');
 
-const production = { wholeBags: 3, dismantledBags: { dadaPahaAtas: 0, pahaBawah: 1, sayap: 0 }, extraPieces: { dadaPahaAtas: 2, pahaBawah: 0, sayap: 0 } };
+const production = { wholeBags: 3, dismantledPieces: { dadaPahaAtas: 0, pahaBawah: 1, sayap: 0 }, extraPieces: { dadaPahaAtas: 2, pahaBawah: 0, sayap: 0 } };
 const opening = { dadaPahaAtas: 2, pahaBawah: 0, sayap: 0 };
 const final = { dadaPahaAtas: 3, pahaBawah: 4, sayap: 2 };
 const pos = { dadaPahaAtas: 12, pahaBawah: 2, sayap: 6 };
@@ -48,7 +48,7 @@ test('struk POS meng-escape nama menu', () => {
 test('struk closing: stok awal, produksi, stok akhir, fisik vs POS per kelompok, selisih, status, status keseluruhan', () => {
   const html = buildClosingReceiptHtml({ outletCode: 'OT-1', outletName: 'Cabang', date: '2026-11-20', shift: '2', result, production, opening, final, audit, printedAt, saved: true, savedAt: 'kemarin' });
   const plain = text(html);
-  for (const expected of ['HASIL CLOSING AYAM', 'Cabang', 'Shift 2', 'STOK AWAL', 'PRODUKSI', 'Kantong utuh digoreng', 'Bongkaran (kantong)', 'Goreng tambahan (pcs)', 'STOK AKHIR', 'FISIK vs POS', 'Dada/Paha Atas', 'Paha Bawah', 'Sayap']) {
+  for (const expected of ['HASIL CLOSING AYAM', 'Cabang', 'Shift 2', 'STOK AWAL', 'PRODUKSI', 'Kantong utuh digoreng', 'Bongkaran (pcs)', 'Goreng tambahan (pcs)', 'STOK AKHIR', 'FISIK vs POS', 'Dada/Paha Atas', 'Paha Bawah', 'Sayap']) {
     assert.ok(plain.includes(expected), expected);
   }
   // nilai dan status persis mengikuti hasil kalkulator asli
@@ -65,6 +65,19 @@ test('struk closing: stok awal, produksi, stok akhir, fisik vs POS per kelompok,
   assert.match(html, /POS: Dada 8 \+ Paha Atas 4/);
   assert.match(html, /Tersimpan di riwayat kemarin/);
   assert.doesNotMatch(html, /menuCode|M-1|\{|\}/);
+});
+
+
+test('struk riwayat lama tetap menampilkan bongkaran dengan satuan kantong', () => {
+  const legacyProduction = {
+    wholeBags: 2,
+    dismantledBags: { dadaPahaAtas: 1, pahaBawah: 0, sayap: 0 },
+    extraPieces: { dadaPahaAtas: 0, pahaBawah: 0, sayap: 0 },
+    fried: { dadaPahaAtas: 5, pahaBawah: 4, sayap: 4 }
+  };
+  const html = buildClosingReceiptHtml({ date: '2026-11-20', shift: '1', outletCode: 'OT-1', result, production: legacyProduction, opening, final, printedAt });
+  assert.match(html, /Bongkaran \(kantong\)/);
+  assert.match(html, /Bongkaran \(kantong\)[\s\S]*Dada\/Paha Atas/);
 });
 
 test('rincian Dada/Paha Atas dihilangkan bila audit tidak cocok dengan angka POS hasil kalkulasi', () => {

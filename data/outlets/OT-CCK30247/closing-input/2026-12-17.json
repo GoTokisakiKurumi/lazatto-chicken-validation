@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "shifts": {
+    "ALL": {
+      "sisaMatengAwal": {
+        "dadaPahaAtas": 8,
+        "pahaBawah": 14,
+        "sayap": 22
+      },
+      "sisaMatengAkhir": {
+        "dadaPahaAtas": 15,
+        "pahaBawah": 27,
+        "sayap": 10
+      },
+      "updatedAt": "2026-12-18T17:45:40.550Z"
+    }
+  }
+}

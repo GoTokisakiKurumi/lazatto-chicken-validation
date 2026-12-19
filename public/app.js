@@ -1,6 +1,5 @@
-import { ApiError, calculateClosing, deleteHistory, getHealth, getHistory, getInitial, getOnlineOrders, getSession, listMenuIdentifications, login, logout, saveClosing, saveMenuIdentification, setUnauthorizedHandler, updateMenuIdentification } from './api.js';
+import { ApiError, calculateClosing, deleteHistory, getHealth, getHistory, getInitial, getSession, listMenuIdentifications, login, logout, saveClosing, saveMenuIdentification, setUnauthorizedHandler, updateMenuIdentification } from './api.js';
 import { initMenuManager } from './menuManager.js';
-import { initOnlineOrders } from './onlineOrders.js';
 import { collectGroupValues, initializeDisclosure } from './formSections.js';
 import { confirmAndDeleteHistoryRecord } from './historyActions.js';
 import { A4_PAGE_CSS, THERMAL_PAGE_CSS, buildPosReportHtml, buildResultReportHtml, menusFromRecord, overallStatus, printHtml, printedAtText, recordReportInput, shiftLabel } from './print.js';
@@ -25,7 +24,6 @@ const state = {
   session: null
 };
 let menuManager = null;
-let onlineOrders = null;
 const $ = (selector) => document.querySelector(selector);
 const numberFormat = new Intl.NumberFormat('id-ID');
 
@@ -97,7 +95,7 @@ function createInput(container, { id, name, label, value = '', required = true }
 function buildGroupInputs() {
   for (const group of GROUPS) {
     createInput($('#dismantled-fields'), {
-      id: `dismantled-${group.key}`, name: `production.dismantledBags.${group.key}`,
+      id: `dismantled-${group.key}`, name: `production.dismantledPieces.${group.key}`,
       label: group.label, value: '0'
     });
     createInput($('#extra-fields'), {
@@ -153,17 +151,19 @@ function collectInput() {
     (id, groupLabel) => readInteger(id, `${label} ${groupLabel}`)
   );
   const wholeBags = readInteger('whole-bags', 'Jumlah kantong ayam utuh');
-  const dismantledBags = groups('dismantled', 'Bongkaran');
+  const dismantledPieces = groups('dismantled', 'Bongkaran');
   const extraPieces = groups('extra', 'Goreng tambahan');
+  const composition = { dadaPahaAtas: 5, pahaBawah: 2, sayap: 2 };
   for (const group of GROUPS) {
-    if (dismantledBags[group.key] > wholeBags) {
-      throw new Error(`Bongkaran ${group.label} tidak boleh melebihi ${wholeBags} kantong utuh.`);
+    const maximum = wholeBags * composition[group.key];
+    if (dismantledPieces[group.key] > maximum) {
+      throw new Error(`Bongkaran ${group.label} tidak boleh melebihi ${maximum} pcs.`);
     }
   }
   return {
     date: context.date,
     shift: context.shift,
-    production: { wholeBags, dismantledBags, extraPieces },
+    production: { wholeBags, dismantledPieces, extraPieces },
     opening: groups('opening', 'Stok awal'),
     final: groups('final', 'Stok akhir')
   };
@@ -197,6 +197,14 @@ function renderWarnings(container, warnings = []) {
     list.append(item);
   }
   container.append(title, list);
+}
+
+function findShiftBefore(shift) {
+    if (shift == 1) return 3;
+    else if (shift == 2) return 1;
+    else if (shift == 3) return 2;
+    else if (shift == "ALL") return 3;
+    else return shift;
 }
 
 function renderInitial(data, context) {
@@ -266,6 +274,8 @@ function renderInitial(data, context) {
   $('#start-closing').disabled = !identification.complete;
   $('#refresh-sales').disabled = Boolean(state.busy);
   $('#closing-context').textContent = `Tanggal ${context.date} · ${shiftLabel(context.shift)}`;
+  $('#closing-sisa-matang-awal').textContent = `Sisa ayam matang shift sebelumnya. (shift ${findShiftBefore(context.shift)})`;
+  $('#closing-sisa-matang-akhir').textContent = `Sisa ayam matang shift saat ini. (shift ${context.shift === 'ALL' ? 3 : context.shift})`;
   $('#closing-warning').hidden = identification.complete;
   $('#closing-warning').replaceChildren();
   if (!identification.complete) {
@@ -900,9 +910,18 @@ function showView(name) {
     button.classList.toggle('active', button.dataset.view === name);
   }
   if (name === 'history') void loadHistory();
-  if (name === 'menus') void menuManager?.load();
-  if (name === 'online' && !$('#online-list').children.length) void onlineOrders?.load();
+  if (name === 'menus') {
+    showMenuCriticalNoticeOnce();
+    void menuManager?.load();
+  }
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function showMenuCriticalNoticeOnce() {
+  const notice = $('#menu-critical-notice');
+  if (!notice || sessionStorage.getItem('lazatto-menu-critical-notice-shown') === '1') return;
+  notice.hidden = false;
+  sessionStorage.setItem('lazatto-menu-critical-notice-shown', '1');
 }
 
 function init() {
@@ -937,6 +956,9 @@ function init() {
   $('#closing-form').addEventListener('submit', (event) => void onCalculate(event));
   $('#save-button').addEventListener('click', () => void onSave());
   $('#load-history').addEventListener('click', () => void loadHistory());
+  $('#dismiss-menu-critical-notice').addEventListener('click', () => {
+    $('#menu-critical-notice').hidden = true;
+  });
   for (const button of document.querySelectorAll('.nav-button')) {
     button.addEventListener('click', () => showView(button.dataset.view));
   }
@@ -946,17 +968,6 @@ function init() {
       invalidateResult();
       updateButtons();
     }
-  });
-  $('#online-date').value = $('#operational-date').value;
-  onlineOrders = initOnlineOrders({
-    elements: {
-      list: $('#online-list'), summary: $('#online-summary'), message: $('#online-message'),
-      load: $('#online-load'), refresh: $('#online-refresh')
-    },
-    loadOrders: async (date, shift, options) => (await getOnlineOrders(date, shift, options)).data,
-    getSelection: () => ({ date: $('#online-date').value, shift: $('#online-shift').value }),
-    friendlyError,
-    setMessage
   });
   menuManager = initMenuManager({
     elements: {
@@ -977,6 +988,7 @@ function init() {
 }
 
 function showLogin(message = '') {
+  sessionStorage.removeItem('lazatto-menu-critical-notice-shown');
   document.body.dataset.screen = 'login';
   $('#app-shell').hidden = true;
   $('#session-bar').hidden = true;
@@ -991,10 +1003,26 @@ function showApp(session) {
   $('#login-screen').hidden = true;
   $('#app-shell').hidden = false;
   $('#session-bar').hidden = false;
-  $('#session-outlet').textContent = session.outletCode;
+  /*$('#session-outlet').textContent = session.outletCode;*/
   $('#session-outlet-name').textContent = session.outletName || '';
   $('#session-user').textContent = session.username;
   document.title = `Lazatto Chicken — ${session.outletCode}`;
+  if (sessionStorage.getItem('lazatto-show-post-login-notices') === '1') {
+    sessionStorage.removeItem('lazatto-show-post-login-notices');
+    showPostLoginNotices();
+  }
+}
+
+function showPostLoginNotices() {
+  const container = $('#post-login-notices');
+  if (!container) return;
+  container.hidden = false;
+  container.querySelectorAll('[data-dismiss-notice]').forEach((button) => {
+    button.addEventListener('click', () => {
+      button.closest('.post-login-card')?.remove();
+      if (!container.querySelector('.post-login-card')) container.hidden = true;
+    }, { once: true });
+  });
 }
 
 // Data tiap outlet tidak boleh tertinggal di layar: setelah login/logout halaman dimuat ulang.
@@ -1053,6 +1081,7 @@ function initAuth() {
     try {
       await login(credentials);
       $('#login-password').value = '';
+      sessionStorage.setItem('lazatto-show-post-login-notices', '1');
       window.location.reload();
       return;
     } catch (error) {
