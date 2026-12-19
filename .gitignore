@@ -3,6 +3,8 @@
 .env.*
 !.env.example
 
+IMPLEMENTATION_PROGRESS.md
+
 data/history/
 data/sales-snapshots/
 data/closing-input/
