@@ -8,7 +8,7 @@ Current Version: v1.0.0
 
 ---
 
-The Story Behind This Project
+## The Story Behind This Project
 
 Cerita proyek ini dimulai ketika saya pertama kali bekerja di Lazatto.
 
