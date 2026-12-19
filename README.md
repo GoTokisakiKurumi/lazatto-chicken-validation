@@ -1,4 +1,4 @@
-Lazatto Chicken Closing
+# Lazatto Chicken Closing
 
 From a manual operational process to a practical web-based solution.
 
@@ -28,7 +28,7 @@ Bagi saya, proyek ini bukan sekadar latihan coding, tetapi contoh bagaimana mema
 
 ---
 
-✨ Key Features
+## ✨ Key Features
 
 - Automatic Calculation — Menghitung kebutuhan potongan ayam berdasarkan data penjualan POS.
 - Menu Identification — Mengidentifikasi menu berdasarkan kategori perhitungan ayam.
@@ -39,7 +39,7 @@ Bagi saya, proyek ini bukan sekadar latihan coding, tetapi contoh bagaimana mema
 
 ---
 
-🛠️ Built With
+## 🛠️ Built With
 
 - Node.js
 - Express.js
@@ -50,32 +50,32 @@ Bagi saya, proyek ini bukan sekadar latihan coding, tetapi contoh bagaimana mema
 
 ---
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-Requirements
+### Requirements
 
 - Node.js v20 atau lebih baru.
 - npm.
 - Koneksi internet untuk mengakses layanan POS Lazatto.
 - Jaringan lokal untuk menghubungkan perangkat pengguna dengan server.
 
-Installation
+### Installation
 
 1. Clone Repository
 
-git clone https://github.com/GoTokisakiKurumi/lazatto-chicken-validation.git
+`git clone https://github.com/GoTokisakiKurumi/lazatto-chicken-validation.git`
 
 2. Masuk ke Folder Proyek
 
-cd lazatto-chicken-validation
+`cd lazatto-chicken-validation`
 
 3. Install Dependencies
 
-npm install
+`npm install`
 
 4. Jalankan Aplikasi
 
-npm start
+`npm start`
 
 Pastikan perintah "start" tersedia di "package.json".
 
