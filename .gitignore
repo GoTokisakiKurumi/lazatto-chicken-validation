@@ -1,4 +1,11 @@
-node_modules/
+ node_modules/
 .env
+.env.*
+!.env.example
+
+data/history/
+data/sales-snapshots/
+data/closing-input/
+
 *.log
-*.lock
+.DS_Store
